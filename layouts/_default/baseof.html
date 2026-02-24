@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ .Site.Title }}</title>
+    {{ $css := resources.Get "css/main.css" | postCSS (dict "config" "./postcss.config.js") }}
+    {{ if hugo.IsProduction }}
+        {{ $css = $css | minify | fingerprint }}
+    {{ end }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+    <script>
+        // Inline dark mode toggle logic
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+        } else {
+          document.documentElement.classList.remove('dark')
+        }
+    </script>
+</head>
+<body class="flex h-full bg-zinc-50 dark:bg-black">
+    <div class="flex w-full">
+        <div class="fixed inset-0 flex justify-center sm:px-8">
+            <div class="flex w-full max-w-7xl lg:px-8">
+                <div class="w-full bg-white ring-1 ring-zinc-100 dark:bg-zinc-900 dark:ring-zinc-300/20"></div>
+            </div>
+        </div>
+        <div class="relative flex w-full flex-col">
+            {{ partial "header.html" . }}
+            <main class="flex-auto">
+                {{ block "main" . }}{{ end }}
+            </main>
+            {{ partial "footer.html" . }}
+        </div>
+    </div>
+</body>
+</html>

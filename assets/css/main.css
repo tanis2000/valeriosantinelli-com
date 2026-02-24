@@ -2,3 +2,5 @@
 @plugin "@tailwindcss/typography";
 @source "../../content";
 @source "../../layouts";
+
+@custom-variant dark (&:where(.dark, .dark *));

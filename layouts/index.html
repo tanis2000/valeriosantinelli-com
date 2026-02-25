@@ -36,40 +36,35 @@
                         </a>
                     </div>
                 </div>
-            </div>
-        </div>
-    </div>
-</div>
-</div>
 
-<!-- Image Carousel Placeholder -->
-<div class="mt-16 sm:mt-20">
-    <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
-        <div style="aspect-ratio: 9/10;"
-            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 md:rotate-2">
-            <img src="/images/tech_1771936246097.png" alt="" class="absolute inset-0 h-full w-full object-cover">
-        </div>
-        <div style="aspect-ratio: 9/10;"
-            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 md:-rotate-2">
-            <img src="/images/music_1771936275635.png" alt="" class="absolute inset-0 h-full w-full object-cover">
-        </div>
-        <div style="aspect-ratio: 9/10;"
-            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 md:rotate-2">
-            <img src="/images/games_1771936374799.png" alt="" class="absolute inset-0 h-full w-full object-cover">
-        </div>
-        <div style="aspect-ratio: 9/10;"
-            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 md:-rotate-2">
-            <img src="/images/writing_1771936404933.png" alt="" class="absolute inset-0 h-full w-full object-cover">
-        </div>
-    </div>
-</div>
+                <!-- Image Carousel Placeholder -->
+                <div class="mt-16 sm:mt-20">
+                    <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
+                        <div style="aspect-ratio: 9/10;"
+                            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 rotate-2">
+                            <img src="/images/tech_1771936246097.png" alt=""
+                                class="absolute inset-0 h-full w-full object-cover">
+                        </div>
+                        <div style="aspect-ratio: 9/10;"
+                            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 -rotate-2">
+                            <img src="/images/music_1771936275635.png" alt=""
+                                class="absolute inset-0 h-full w-full object-cover">
+                        </div>
+                        <div style="aspect-ratio: 9/10;"
+                            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 rotate-2">
+                            <img src="/images/games_1771936374799.png" alt=""
+                                class="absolute inset-0 h-full w-full object-cover">
+                        </div>
+                        <div style="aspect-ratio: 9/10;"
+                            class="relative w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 -rotate-2">
+                            <img src="/images/writing_1771936404933.png" alt=""
+                                class="absolute inset-0 h-full w-full object-cover">
+                        </div>
+                    </div>
+                </div>
 
-<div class="sm:px-8 mt-24 md:mt-28">
-    <div class="mx-auto w-full max-w-7xl lg:px-8">
-        <div class="relative px-4 sm:px-8 lg:px-12">
-            <div class="mx-auto max-w-2xl lg:max-w-5xl">
                 <!-- Articles and Resume setup -->
-                <div>
+                <div class="mt-24 md:mt-28">
                     <div class="mx-auto grid max-w-xl grid-cols-1 gap-y-20 lg:max-w-none lg:grid-cols-2">
                         <div class="flex flex-col gap-16">
                             {{ range first 3 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}

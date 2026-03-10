@@ -76,9 +76,9 @@
 | DM-02 | Phase 2 | Pending |
 | DM-03 | Phase 2 | Pending |
 | DM-04 | Phase 2 | Pending |
-| LAYOUT-01 | Phase 2 | Pending |
-| LAYOUT-02 | Phase 2 | Pending |
-| LAYOUT-03 | Phase 2 | Pending |
+| LAYOUT-01 | Phase 1 | Pending |
+| LAYOUT-02 | Phase 1 | Pending |
+| LAYOUT-03 | Phase 1 | Pending |
 
 **Coverage:**
 - v1 requirements: 14 total
@@ -88,4 +88,4 @@
 ---
 
 *Requirements defined: 2026-03-10*
-*Last updated: 2026-03-10 after initial definition*
+*Last updated: 2026-03-10 after roadmap creation*

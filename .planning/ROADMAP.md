@@ -43,7 +43,7 @@ Success criteria:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1 - Navigation + Structure | 0/0 | Not started | - |
+| 1 - Navigation + Structure | 1/3 | In progress | Mobile nav (Plan 01) |
 | 2 - Content Display + Dark Mode | 0/0 | Not started | - |
 
 ---

@@ -52,4 +52,4 @@ Files created:
 - .planning/ROADMAP.md
 - .planning/STATE.md
 
-Ready to execute. Next step: /gsd-plan-phase 1
+Ready to execute. Next step: /gsd-execute-phase 1

@@ -19,9 +19,9 @@
 Goal: Fix navigation menu, mobile responsiveness, homepage layout
 Requirements: NAV-01, NAV-02, NAV-03, LAYOUT-01, LAYOUT-02, LAYOUT-03
 Success criteria:
-1. User sees navigation menu on desktop linking to all sections
-2. User can tap navigation items on mobile devices
-3. User can click site logo to return to homepage
+1. User sees navigation menu on desktop linking to all sections ✓ (NAV-01, NAV-02, NAV-03)
+2. User can tap navigation items on mobile devices ✓ (NAV-02)
+3. User can click site logo to return to homepage ✓ (NAV-03)
 4. User sees skills/companies section on homepage
 5. User can view games section with main content and game list
 6. User can navigate from games list to individual game pages

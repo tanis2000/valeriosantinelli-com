@@ -27,8 +27,8 @@
 
 ### Layout & Structure
 
-- [ ] **LAYOUT-01**: Skills/companies box displays properly on homepage (or shows placeholder if no data)
-- [ ] **LAYOUT-02**: Games section shows main content AND list of games with links
+- [x] **LAYOUT-01**: Skills/companies box displays properly on homepage (or shows placeholder if no data)
+- [x] **LAYOUT-02**: Games section shows main content AND list of games with links
 - [ ] **LAYOUT-03**: Content is organized in proper Hugo sections (not混 in blog folder)
 
 ## v2 Requirements
@@ -76,8 +76,8 @@
 | DM-02 | Phase 2 | Pending |
 | DM-03 | Phase 2 | Pending |
 | DM-04 | Phase 2 | Pending |
-| LAYOUT-01 | Phase 1 | Pending |
-| LAYOUT-02 | Phase 1 | Pending |
+| LAYOUT-01 | Phase 1 | Complete |
+| LAYOUT-02 | Phase 1 | Complete |
 | LAYOUT-03 | Phase 1 | Pending |
 
 **Coverage:**

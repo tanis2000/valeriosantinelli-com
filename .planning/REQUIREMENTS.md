@@ -13,16 +13,16 @@
 
 ### Content Display
 
-- [ ] **CONT-01**: Users can view all blog posts with readable text in both light and dark modes
-- [ ] **CONT-02**: Users can view game details with proper text contrast in dark mode
+- [x] **CONT-01**: Users can view all blog posts with readable text in both light and dark modes
+- [x] **CONT-02**: Users can view game details with proper text contrast in dark mode
 - [ ] **CONT-03**: Users can navigate from games list to individual game pages
 - [ ] **CONT-04**: Users can view music, writing, and about pages
 
 ### Dark Mode
 
 - [ ] **DM-01**: Dark mode toggle works on all pages without requiring JavaScript
-- [ ] **DM-02**: Text contrast meets WCAG 2.2 AA minimum (4.5:1 ratio) in dark mode
-- [ ] **DM-03**: Dark mode preserves visual hierarchy (headings, body text, links)
+- [x] **DM-02**: Text contrast meets WCAG 2.2 AA minimum (4.5:1 ratio) in dark mode
+- [x] **DM-03**: Dark mode preserves visual hierarchy (headings, body text, links)
 - [ ] **DM-04**: Dark mode respects system preference (prefers-color-scheme)
 
 ### Layout & Structure
@@ -68,13 +68,13 @@
 | NAV-01 | Phase 1 | Pending |
 | NAV-02 | Phase 1 | Pending |
 | NAV-03 | Phase 1 | Pending |
-| CONT-01 | Phase 2 | Pending |
-| CONT-02 | Phase 2 | Pending |
+| CONT-01 | Phase 2 | Complete |
+| CONT-02 | Phase 2 | Complete |
 | CONT-03 | Phase 2 | Pending |
 | CONT-04 | Phase 2 | Pending |
 | DM-01 | Phase 2 | Pending |
-| DM-02 | Phase 2 | Pending |
-| DM-03 | Phase 2 | Pending |
+| DM-02 | Phase 2 | Complete |
+| DM-03 | Phase 2 | Complete |
 | DM-04 | Phase 2 | Pending |
 | LAYOUT-01 | Phase 1 | Complete |
 | LAYOUT-02 | Phase 1 | Complete |

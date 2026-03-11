@@ -1,0 +1,35 @@
+<nav class="pointer-events-auto">
+    <ul class="flex rounded-full bg-white/90 px-3 text-sm font-medium text-zinc-800 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-900/5 backdrop-blur dark:bg-zinc-800/90 dark:text-zinc-200 dark:ring-white/10">
+        {{ $currentPage := . }}
+        {{ range .Site.Menus.main }}
+        <li>
+            {{ $active := or ($currentPage.IsMenuCurrent .) ($currentPage.HasMenuCurrent .) }}
+            {{ with .Page }}
+                {{ $active = or $active (eq $currentPage.RelPermalink .RelPermalink) }}
+            {{ end }}
+            <a class="{{ if $active }}font-bold text-teal-600 dark:text-teal-400{{ else }}transition hover:text-teal-500 dark:hover:text-teal-400{{ end }} relative block px-3 py-2"
+               href="{{ .URL }}"
+               {{ if .Params.target }}target="{{ .Params.target }}"{{ end }}>
+                {{ .Name }}
+            </a>
+            {{ if .HasChildren }}
+            <ul class="absolute hidden rounded-lg bg-white/95 px-3 py-3 text-base font-medium text-zinc-800 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-900/5 backdrop-blur dark:bg-zinc-800/95 dark:text-zinc-200 dark:ring-white/10 group-hover:block">
+                {{ range .Children }}
+                <li>
+                    {{ $childActive := or ($currentPage.IsMenuCurrent .) ($currentPage.HasMenuCurrent .) }}
+                    {{ with .Page }}
+                        {{ $childActive = or $childActive (eq $currentPage.RelPermalink .RelPermalink) }}
+                    {{ end }}
+                    <a class="{{ if $childActive }}font-bold text-teal-600 dark:text-teal-400{{ else }}transition hover:text-teal-500 dark:hover:text-teal-400{{ end }} block px-3 py-2"
+                       href="{{ .URL }}"
+                       {{ if .Params.target }}target="{{ .Params.target }}"{{ end }}>
+                        {{ .Name }}
+                    </a>
+                </li>
+                {{ end }}
+            </ul>
+            {{ end }}
+        </li>
+        {{ end }}
+    </ul>
+</nav>

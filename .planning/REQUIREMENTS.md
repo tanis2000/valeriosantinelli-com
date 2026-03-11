@@ -15,8 +15,8 @@
 
 - [x] **CONT-01**: Users can view all blog posts with readable text in both light and dark modes
 - [x] **CONT-02**: Users can view game details with proper text contrast in dark mode
-- [ ] **CONT-03**: Users can navigate from games list to individual game pages
-- [ ] **CONT-04**: Users can view music, writing, and about pages
+- [x] **CONT-03**: Users can navigate from games list to individual game pages
+- [x] **CONT-04**: Users can view music, writing, and about pages
 
 ### Dark Mode
 
@@ -70,8 +70,8 @@
 | NAV-03 | Phase 1 | Pending |
 | CONT-01 | Phase 2 | Complete |
 | CONT-02 | Phase 2 | Complete |
-| CONT-03 | Phase 2 | Pending |
-| CONT-04 | Phase 2 | Pending |
+| CONT-03 | Phase 2 | Complete |
+| CONT-04 | Phase 2 | Complete |
 | DM-01 | Phase 2 | Pending |
 | DM-02 | Phase 2 | Complete |
 | DM-03 | Phase 2 | Complete |

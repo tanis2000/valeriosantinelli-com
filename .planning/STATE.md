@@ -3,18 +3,18 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-last_updated: "2026-03-11T13:23:21.193Z"
+last_updated: "2026-03-11T13:26:20.702Z"
 progress:
   total_phases: 4
-  completed_phases: 1
+  completed_phases: 2
   total_plans: 10
-  completed_plans: 8
+  completed_plans: 9
 ---
 
 # State: Personal Website Fixes
 
 **Defined:** 2026-03-10  
-**Last updated:** 2026-03-11 (Phase 01 complete, Phase 02 planning complete)  
+**Last updated:** 2026-03-11 (Phase 01 complete, Phase 02 gap closure plans complete)  
 
 ---
 
@@ -43,17 +43,17 @@ Phase 1: Navigation + Structure (Complete)
 Phase 2: Content Display + Dark Mode (Complete)
 
 ### Current Plan
-None (Phase 02 gap closure complete — Plan 08 done)
+None (Phase 02 gap closure complete — Plan 09 done)
 
 ### Progress
-- **Overall:** 80% complete [████████░░] (8/10 plans)
+- **Overall:** 90% complete [█████████░] (9/10 plans)
 - **Phase 1:** Complete (Plans 01-03 complete)
-- **Phase 2:** Complete (Plans 04-08 complete, including gap closure)
+- **Phase 2:** Complete (Plans 04-09 complete, including gap closure plans 08 and 09)
 
 ### Next Steps
-1. Execute Phase 2 (dark mode and text contrast fixes)
+1. Plan and execute Phase 03 or remaining phases
    ```bash
-   /gsd-execute-phase 02-content--dark-mode
+   /gsd-plan-phase 03
    ```
 
 ---
@@ -81,6 +81,7 @@ None — Phase 01 complete, Phase 02 planning complete
 - Dark mode and content display combined (contrast fixes affect both)
 - Homepage layout: Skills and Games sections use consistent card styling with fallbacks
 - Menu partial: Recursive rendering for nested sections with active state detection
+- Games section: Individual content pages over blog-embedded content; section intro hidden when pages present
 
 ### Todos
 - Phase 01 complete: All 3 plans verified
@@ -96,12 +97,14 @@ None — Phase 01 complete, Phase 02 planning complete
   - Plan 06: Cross-page consistency verification
   - Plan 07: Phase completion
   - Plan 08 (gap closure): Fixed UAT-discovered contrast regressions — hover overlay, dark mode preview text, bare prose-invert in light mode
+  - Plan 09 (gap closure): Created individual game content pages (Binocle, CSenon 3, UOX3); conditional intro hides when game pages exist
 
 ---
 
 ## Session Continuity
 
-**This session:** Phase 01 complete, Phase 02 complete  
+**This session:** Phase 01 complete, Phase 02 complete (including gap closure plans 08 and 09)  
+**Stopped at:** Completed 02-content--dark-mode-09-PLAN.md  
 **Next session:** Plan Phase 03
 
 ---

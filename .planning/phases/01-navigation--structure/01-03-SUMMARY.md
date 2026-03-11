@@ -96,11 +96,12 @@ None - no external service configuration required.
 
 *Phase: 01-navigation--structure*
 *Completed: 2026-03-11*
+
 ## Self-Check: PASSED
 
-### Self-Check Verification
-- layouts/partials/menu.html exists: $(test -f layouts/partials/menu.html && echo "YES" || echo "NO")
-- menu.html contains range: $(grep -q "range" layouts/partials/menu.html && echo "YES" || echo "NO")
-- Commit bbcb733 exists: $(git log --oneline | grep -q "bbcb733" && echo "YES" || echo "NO")
+- layouts/partials/menu.html exists: YES
+- menu.html contains range: YES
+- Commit bbcb733 exists: YES
 - SUMMARY.md created: YES
-## Self-Check: PASSED
+- STATE.md updated: YES
+- ROADMAP.md updated: YES

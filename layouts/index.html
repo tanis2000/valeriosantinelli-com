@@ -95,7 +95,7 @@
                             {{ end }}
                         </div>
                         <div class="space-y-10 lg:pl-16 xl:pl-24">
-                            <!-- Resume/Experience Card -->
+                            <!-- Skills & Companies Card -->
                             <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
                                 <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
                                     <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
@@ -111,9 +111,13 @@
                                     <span class="ml-3">Skills & Companies</span>
                                 </h2>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    Companies I worked with: Lavazza, ABB, BPM, SDA Bocconi, multiplayer.it,
-                                    Register.it, Sofim Gefina s.p.a., Yamaha, Synlab lab services, KYMCO, CSI Piemonte,
-                                    Hearst Magazines, Fujitsu, Bitmama, Reply, Claber s.p.a.
+                                    {{ if .Site.Params.companies }}
+                                        {{ range .Site.Params.companies }}
+                                            {{ . }}<br>
+                                        {{ end }}
+                                    {{ else }}
+                                        <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    {{ end }}
                                 </p>
                             </div>
                         </div>

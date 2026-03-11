@@ -112,7 +112,8 @@
                                 </h2>
                                 <div class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
                                     {{ $gamesPage := $.Site.GetPage "/games" }}
-                                    {{ if $gamesPage }}
+                                    {{ $gamePages := where .Site.RegularPages "Section" "games" }}
+                                    {{ if and $gamesPage (not $gamePages) }}
                                         <p class="mb-4">{{ $gamesPage.Content | safeHTML }}</p>
                                     {{ end }}
                                     <div class="space-y-4">

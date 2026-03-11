@@ -24,7 +24,7 @@ Success criteria:
 3. User can click site logo to return to homepage ✓ (NAV-03)
 4. User sees skills/companies section on homepage
 5. User can view games section with main content and game list
-6. User can navigate from games list to individual game pages
+6. User can navigate from games list to individual game pages ✓
 
 **Phase 2: Content Display + Dark Mode**
 Goal: Fix text contrast bugs and implement working dark mode
@@ -43,7 +43,7 @@ Success criteria:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1 - Navigation + Structure | 1/3 | In progress | Mobile nav (Plan 01) |
+| 1 - Navigation + Structure | 3/3 | Complete | Mobile nav (Plan 01), Homepage layout (Plan 02), Menu partial (Plan 03) |
 | 2 - Content Display + Dark Mode | 0/0 | Not started | - |
 
 ---
@@ -52,4 +52,4 @@ Files created:
 - .planning/ROADMAP.md
 - .planning/STATE.md
 
-Ready to execute. Next step: /gsd-execute-phase 1
+Phase 1 complete. Ready for Phase 2 or verification.

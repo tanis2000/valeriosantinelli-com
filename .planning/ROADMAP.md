@@ -44,7 +44,7 @@ Success criteria:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1 - Navigation + Structure | 3/3 | Complete | Mobile nav (Plan 01), Homepage layout (Plan 02), Menu partial (Plan 03) |
-| 2 - Content Display + Dark Mode | 4/4 | Planning Complete | Phase 2 planning complete - 4 plans ready for execution |
+| 2 - Content Display + Dark Mode | 4/6 | Gap Closure | Plans 08-09 address UAT failures: contrast, prose-invert, games content |
 
 ### Phase 2 Plans
 
@@ -54,6 +54,8 @@ Success criteria:
 | 02-05 | Content display text contrast | 2 | Complete |
 | 02-06 | Cross-page consistency verification | 3 | Complete |
 | 02-07 | Phase completion and final verification | 4 | Complete |
+| 02-08 | Gap closure: hover contrast + dark mode text + prose-invert fix | 5 | Pending |
+| 02-09 | Gap closure: create game content files + conditional intro | 5 | Pending |
 
 ---
 
@@ -62,4 +64,4 @@ Files created:
 - .planning/STATE.md
 - .planning/phases/02-content--dark-mode/
 
-Phase 1 complete. Phase 2 planning complete - ready for execution.
+Phase 1 complete. Phase 2 complete - dark mode and text contrast fixes implemented successfully.

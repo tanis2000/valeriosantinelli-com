@@ -7,7 +7,8 @@ tags:
   - "binocle"
   - "games"
   - "ludum-dare"
-coverImage: "8B5A994E-B7D8-4463-8300-5EEDBC40F487.png"
+params:
+  coverImage: "8B5A994E-B7D8-4463-8300-5EEDBC40F487.png"
 ---
 
 Santa frowns to town is my Ludum Dare 43 entry.

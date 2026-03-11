@@ -11,7 +11,8 @@ tags:
   - "issue"
   - "macos"
   - "sound"
-coverImage: "malte-wingen-PDX_a_82obo-unsplash.jpg"
+params:
+  coverImage: "malte-wingen-PDX_a_82obo-unsplash.jpg"
 ---
 
 I've had a weird issue with bluetooth earphones since I updated my macOS version to Catalina. It looks like it's not yet been fixed and from time to time it just reappears.

@@ -3,7 +3,8 @@ title: "The Poet, iOS word puzzle game"
 date: 2016-04-12
 categories: 
   - "games"
-coverImage: "thepoet_en_01.jpg"
+params:
+  coverImage: "thepoet_en_01.jpg"
 ---
 
 **The Poet** is a word puzzle game for **iOS** where you have to reorder the words scattered on different tiles so that they make an aphorism. 

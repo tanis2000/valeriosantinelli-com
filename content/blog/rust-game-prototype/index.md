@@ -6,7 +6,8 @@ categories:
 tags: 
   - "gamedev"
   - "rust"
-coverImage: "minigame-rust-0001.png"
+params:
+  coverImage: "minigame-rust-0001.png"
 ---
 
 # What's Rust?

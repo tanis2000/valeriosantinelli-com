@@ -3,7 +3,8 @@ title: "Forks & Porks"
 date: 2016-04-12
 categories: 
   - "games"
-coverImage: "ld34-02.gif"
+params:
+  coverImage: "ld34-02.gif"
 ---
 
 Forks & Porks is a game I made for the Ludum Dare 34 compo. I created all the assets, from graphics to sound and music. I also developed all the code.

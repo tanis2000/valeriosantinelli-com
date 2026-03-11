@@ -3,7 +3,8 @@ title: "GattoMagico"
 date: 2016-04-20
 categories: 
   - "games"
-coverImage: "LD35-gameplay-02.png"
+params:
+  coverImage: "LD35-gameplay-02.png"
 ---
 
 GattoMagico is a videogame I made for the Ludum Dare 35 compo.

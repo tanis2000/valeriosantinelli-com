@@ -3,7 +3,8 @@ title: "Bostik Kabaddi"
 date: 2017-03-06
 categories: 
   - "games"
-coverImage: "vlcsnap-2017-03-01-23h42m38s106.png"
+params:
+  coverImage: "vlcsnap-2017-03-01-23h42m38s106.png"
 ---
 
 # What's this?

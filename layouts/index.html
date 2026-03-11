@@ -82,8 +82,7 @@
                                         class="absolute inset-y-0 left-0 flex items-center" aria-hidden="true"><span
                                             class="h-4 w-0.5 rounded-full bg-zinc-200 dark:bg-zinc-500"></span></span>{{
                                     .Date.Format "January 2, 2006" }}</time>
-                                <p class="relative z-10 mt-2 text-sm text-zinc-600 group-hover:text-zinc-800 dark:text-zinc-300">{{ .Summary }}
-                                </p>
+                                <p class="relative z-10 mt-2 text-sm text-zinc-600 group-hover:text-zinc-800 dark:text-zinc-300 dark:group-hover:text-zinc-100">{{ .Summary | plainify | htmlUnescape }}</p>
                                 <div aria-hidden="true"
                                     class="relative z-10 mt-4 flex items-center text-sm font-medium text-teal-500">Read
                                     article<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
@@ -125,7 +124,7 @@
                                                     <span class="absolute inset-0 z-20 rounded-lg"></span>
                                                     <span class="relative z-10">{{ .Title }}</span>
                                                 </h3>
-                                                <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">{{ .Summary }}</p>
+                                                <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">{{ .Summary | plainify | htmlUnescape }}</p>
                                             </div>
                                             <time class="mt-4 text-xs text-zinc-400 dark:text-zinc-500">{{ .Date.Format "January 2, 2006" }}</time>
                                         </div>

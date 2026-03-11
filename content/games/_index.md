@@ -58,4 +58,3 @@ I've also been a Role Playing Games addict, both on computer and with pen and pa
 
 I also enjoy playing tabletop and card games every once in a while.
 
-\[siteorigin\_widget class="SiteOrigin\_Panels\_Widgets\_PostLoop"\]\[/siteorigin\_widget\]

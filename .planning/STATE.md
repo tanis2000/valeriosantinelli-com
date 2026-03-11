@@ -73,6 +73,14 @@ None — Phase 01 complete, Phase 02 planning complete
 
 ---
 
+### Quick Tasks Completed
+
+| # | Description | Date | Commit | Directory |
+|---|-------------|------|--------|-----------|
+| 001 | fix the header tag to have the same background as the main tag just like with the tailwindcss spotlight theme | 2026-03-11 | | [1-fix-the-header-tag-to-have-the-same-back](./quick/1-fix-the-header-tag-to-have-the-same-back/) |
+
+---
+
 ## Accumulated Context
 
 ### Decisions

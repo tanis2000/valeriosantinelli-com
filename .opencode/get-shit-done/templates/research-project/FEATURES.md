@@ -1,62 +1,147 @@
-## RESEARCH COMPLETE
+# Features Research Template
 
-**Project:** Personal Portfolio Website
-**Mode:** Ecosystem (Features dimension)
-**Confidence:** HIGH
+Template for `.planning/research/FEATURES.md` — feature landscape for the project domain.
 
-### Key Findings
+<template>
 
-1. **Table stakes** are non-negotiable: Users expect navigation, responsive design, dark mode toggle, and content display. Missing these causes immediate user drop-off.
+```markdown
+# Feature Research
 
-2. **Differentiators** include unique content organization (Blog/Games/Music/Writing), project cards with tech stack, and RSS feeds. These separate good from great.
+**Domain:** [domain type]
+**Researched:** [date]
+**Confidence:** [HIGH/MEDIUM/LOW]
 
-3. **Anti-features** to avoid: Analytics/tracking (invasive), user accounts (over-engineering), comment systems (spam-prone), e-commerce (distracts from portfolio purpose).
+## Feature Landscape
 
-4. **Architecture:** Simple Hugo static site with content sections. Use Hugo's built-in features (taxonomies, templates, RSS) rather than custom solutions.
+### Table Stakes (Users Expect These)
 
-5. **Stack:** Hugo Extended + Tailwind CSS v4.2.1. No database needed. Deployment via GitHub Actions to OVH FTP.
+Features users assume exist. Missing these = product feels incomplete.
 
-### Files Created
+| Feature | Why Expected | Complexity | Notes |
+|---------|--------------|------------|-------|
+| [feature] | [user expectation] | LOW/MEDIUM/HIGH | [implementation notes] |
+| [feature] | [user expectation] | LOW/MEDIUM/HIGH | [implementation notes] |
+| [feature] | [user expectation] | LOW/MEDIUM/HIGH | [implementation notes] |
 
-| File | Purpose |
-|------|---------|
-| .planning/research/SUMMARY.md | Executive summary with roadmap implications |
-| .planning/research/STACK.md | Technology recommendations |
-| .planning/research/FEATURES.md | Feature landscape (table stakes, differentiators, anti-features) |
-| .planning/research/ARCHITECTURE.md | Architecture patterns |
-| .planning/research/PITFALLS.md | Domain pitfalls |
+### Differentiators (Competitive Advantage)
 
-### Confidence Assessment
+Features that set the product apart. Not required, but valuable.
 
-| Area | Level | Reason |
-|------|-------|--------|
-| Stack | HIGH | GitHub themes show consistent Hugo + Tailwind pattern |
-| Features | HIGH | Analysis of 30+ portfolio themes shows clear consensus |
-| Architecture | HIGH | Hugo static site architecture is well-documented |
-| Pitfalls | HIGH | Analytics/admin panels consistently avoided in personal sites |
+| Feature | Value Proposition | Complexity | Notes |
+|---------|-------------------|------------|-------|
+| [feature] | [why it matters] | LOW/MEDIUM/HIGH | [implementation notes] |
+| [feature] | [why it matters] | LOW/MEDIUM/HIGH | [implementation notes] |
+| [feature] | [why it matters] | LOW/MEDIUM/HIGH | [implementation notes] |
 
-### Roadmap Implications
+### Anti-Features (Commonly Requested, Often Problematic)
 
-Based on research, suggested phase structure:
+Features that seem good but create problems.
 
-1. **Phase 1 (MVP):** Navigation menu + responsive layout + dark mode toggle
-   - Addresses: Navigation, responsive design, basic structure
-   - Avoids: Over-engineering (no analytics, no admin panel)
+| Feature | Why Requested | Why Problematic | Alternative |
+|---------|---------------|-----------------|-------------|
+| [feature] | [surface appeal] | [actual problems] | [better approach] |
+| [feature] | [surface appeal] | [actual problems] | [better approach] |
 
-2. **Phase 2:** Content display polish + dark mode toggle
-   - Addresses: Text contrast fixes (black on dark grey bug), contact info
-   - Avoids: Complex admin interfaces
+## Feature Dependencies
 
-3. **Phase 3:** Differentiators
-   - Addresses: Project cards with tech stack, blog categories/tags, RSS feed
-   - Adds polish without complexity
+```
+[Feature A]
+    └──requires──> [Feature B]
+                       └──requires──> [Feature C]
 
-4. **Phase 4:** Future Enhancements
-   - Addresses: Performance optimization, SEO enhancements
-   - Only add if metrics show users need better findability
+[Feature D] ──enhances──> [Feature A]
 
-### Open Questions
+[Feature E] ──conflicts──> [Feature F]
+```
 
-- **Real-world analytics for personal sites:** Could add research on whether basic analytics (privacy-respecting) provides value vs complexity
-- **SEO best practices for personal blogs:** May need later phase if content growth demands better findability
-- **Performance benchmarks:** Could research load time targets for personal portfolios
+### Dependency Notes
+
+- **[Feature A] requires [Feature B]:** [why the dependency exists]
+- **[Feature D] enhances [Feature A]:** [how they work together]
+- **[Feature E] conflicts with [Feature F]:** [why they're incompatible]
+
+## MVP Definition
+
+### Launch With (v1)
+
+Minimum viable product — what's needed to validate the concept.
+
+- [ ] [Feature] — [why essential]
+- [ ] [Feature] — [why essential]
+- [ ] [Feature] — [why essential]
+
+### Add After Validation (v1.x)
+
+Features to add once core is working.
+
+- [ ] [Feature] — [trigger for adding]
+- [ ] [Feature] — [trigger for adding]
+
+### Future Consideration (v2+)
+
+Features to defer until product-market fit is established.
+
+- [ ] [Feature] — [why defer]
+- [ ] [Feature] — [why defer]
+
+## Feature Prioritization Matrix
+
+| Feature | User Value | Implementation Cost | Priority |
+|---------|------------|---------------------|----------|
+| [feature] | HIGH/MEDIUM/LOW | HIGH/MEDIUM/LOW | P1/P2/P3 |
+| [feature] | HIGH/MEDIUM/LOW | HIGH/MEDIUM/LOW | P1/P2/P3 |
+| [feature] | HIGH/MEDIUM/LOW | HIGH/MEDIUM/LOW | P1/P2/P3 |
+
+**Priority key:**
+- P1: Must have for launch
+- P2: Should have, add when possible
+- P3: Nice to have, future consideration
+
+## Competitor Feature Analysis
+
+| Feature | Competitor A | Competitor B | Our Approach |
+|---------|--------------|--------------|--------------|
+| [feature] | [how they do it] | [how they do it] | [our plan] |
+| [feature] | [how they do it] | [how they do it] | [our plan] |
+
+## Sources
+
+- [Competitor products analyzed]
+- [User research or feedback sources]
+- [Industry standards referenced]
+
+---
+*Feature research for: [domain]*
+*Researched: [date]*
+```
+
+</template>
+
+<guidelines>
+
+**Table Stakes:**
+- These are non-negotiable for launch
+- Users don't give credit for having them, but penalize for missing them
+- Example: A community platform without user profiles is broken
+
+**Differentiators:**
+- These are where you compete
+- Should align with the Core Value from PROJECT.md
+- Don't try to differentiate on everything
+
+**Anti-Features:**
+- Prevent scope creep by documenting what seems good but isn't
+- Include the alternative approach
+- Example: "Real-time everything" often creates complexity without value
+
+**Feature Dependencies:**
+- Critical for roadmap phase ordering
+- If A requires B, B must be in an earlier phase
+- Conflicts inform what NOT to combine in same phase
+
+**MVP Definition:**
+- Be ruthless about what's truly minimum
+- "Nice to have" is not MVP
+- Launch with less, validate, then expand
+
+</guidelines>

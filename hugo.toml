@@ -4,6 +4,11 @@ title = 'Valerio Santinelli'
 
 [params]
 companies = ["ABB","BPM","Lavazza","Sofim Gefina","Yamaha","Synlab","Kymco","CSI Piemonte","SDA Bocconi","Hearst Magazines","Fujitsu","Bitmama","Multiplayer.it","Register.it","Reply","Claber","Comac","Deutsche Telekom"]
+[params.skills]
+mobile = ["iOS", "Android"]
+frontend = ["JavaScript", "C#", "Angular","React","Vue"]
+backend = ["C#", "C/C++", "Java", "Windows API", "QT", "Eclipse RCP", "Spring Boot", "SQL RDBMS", "NO-SQL Technologies"]
+games = ["Unity", "Unreal Engine", "Godot", "Homemade C engine"]
 
 [markup.goldmark.renderer]
 unsafe = true

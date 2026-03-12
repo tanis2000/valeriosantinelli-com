@@ -3,7 +3,7 @@ title: "Games"
 date: 2016-04-12
 ---
 
-### A short history
+# A short history
 
 I've always been a passionate games since I was a kid. Of course this shortly led me to learning how to write my own games. I was 4 when I started copying the games found on paper magazines on my father's Commodore VIC 20. 
 I can still remember the time it took to save and load those games from the tape recorder. And all of the problems when the tape twirled and got stuck in the recorder! 
@@ -12,7 +12,7 @@ During school time I spent a lot of time developing my own games, tools and engi
 
 Later on I managed to work remotely for a few US based companies until I later started my own company.
 
-### Personal projects
+# Personal projects
 
 Here's a list of the personal projects I worked on. It's not necessarily in chronological order, but it gives an idea of the kind of stuff that I'm interested in when talking about making videogames. Some of those projects have never seen the light of the day as I've never released them, though. I'm not even sure I still have the code lying around.
 
@@ -44,13 +44,13 @@ Even though I value Unity as a very good engine when you need to cut the time an
 
 I’m also working on a prototype cross platform engine written in Rust. It started as a mini game prototype and it evolved to a stage where it runs on desktops, mobiles and soon in browsers
 
-### Beta testing
+# Beta testing
 
 I've been beta testing a lot of games, especially multiplayer ones. To name a few: Ultima Online, Anarchy Online, DarkSpace Mimesis Online, Disney's ToonTown, Dark Age of Camelot, Dragon Empires, Shadowbane, Project IGI 2, Prigioni.
 
 I also beta tested a lot of different SDKs: Crystal Space, Nebula Device (the one used by Radon Labs' Nomads), Auran's Jet, NeL (Nevrax Library, the one made for the MMO Ryzom), WildTangent WebDriver, LithTech SDK.
 
-### More games
+# More games
 
 I've been an active member of the MUD-Dev community, a community of developers and designers of online games constantly exchanging opinions and ideas with people working at places like Sony, Mythic Entertainment, Skotos, and the like.
 

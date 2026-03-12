@@ -15,7 +15,7 @@ progress:
 # State: Personal Website Fixes
 
 **Defined:** 2026-03-10  
-**Last updated:** 2026-03-12 (Quick task 003: Games page desktop layout - show game list in right column)  
+**Last updated:** 2026-03-12 (Quick task 004: Add coverImage to games list sidebar in games page)  
 
 ---
 
@@ -116,7 +116,7 @@ None — Phase 01 complete, Phase 02 planning complete
 ## Session Continuity
 
 **This session:** Phase 01 complete, Phase 02 complete (including gap closure plans 08 and 09)  
-**Stopped at:** Completed quick task 003: Games page desktop layout - show game list in right column
+**Stopped at:** Completed quick task 004: Add coverImage to games list sidebar in games page
 **Next session:** Plan Phase 03
 
 ---

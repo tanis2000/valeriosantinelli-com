@@ -3,7 +3,7 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: "Completed quick task 003: Games page desktop layout — show game list in right-side column"
+stopped_at: "Completed quick task 004: Add coverImage to games list sidebar in layouts/games/list.html"
 last_updated: "2026-03-12T00:00:00.000Z"
 progress:
   total_phases: 4
@@ -81,6 +81,7 @@ None — Phase 01 complete, Phase 02 planning complete
 | 001 | fix the header tag to have the same background as the main tag just like with the tailwindcss spotlight theme | 2026-03-11 | ad0edf1 | [1-fix-the-header-tag-to-have-the-same-back](./quick/1-fix-the-header-tag-to-have-the-same-back/) |
 | 002 | Fix the visualization of the content when there is no date | 2026-03-11 | 70ca7a4 | [2-fix-the-visualization-of-the-content-whe](./quick/2-fix-the-visualization-of-the-content-whe/) |
 | 003 | Games page desktop layout: show game list in right-side column | 2026-03-12 | a002d14 | [3-games-page-desktop-layout-show-game-list](./quick/3-games-page-desktop-layout-show-game-list/) |
+| 004 | Add coverImage to games list sidebar in layouts/games/list.html | 2026-03-12 | bb353de | [4-add-coverimage-to-games-list-sidebar-in-](./quick/4-add-coverimage-to-games-list-sidebar-in-/) |
 
 ---
 

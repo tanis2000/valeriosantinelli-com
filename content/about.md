@@ -2,8 +2,10 @@
 title: "About"
 description: "I’m Valerio Santinelli. Entrepreneur, game developer, guitar player and writer based in Bergamo, Italy."
 ---
-I’m Valerio Santinelli, a software developer, entrepreneur, and musician based in Italy.
+Welcome to my personal site. My name is Valerio Santinelli.
 
-This is a placeholder for my full biography.
+I am the **CTO** and **founder** of [Altralogica s.r.l.](http://www.altralogica.it), a software development company.
 
-_More details coming soon._
+There I lead the team that develops mobile apps, web and desktop applications, and video games.
+
+At night, you can easily find me playing guitars with my bands.

@@ -29,9 +29,16 @@
                             <h2 class="text-sm font-semibold text-zinc-900 dark:text-zinc-50 uppercase tracking-widest mb-6">Games</h2>
                             <ul class="space-y-4">
                                 {{ range .Pages }}
+                                {{ $cover := "" }}
+                                {{ if .Params.coverImage }}
+                                  {{ $cover = .Resources.Get (printf "images/%s" .Params.coverImage) }}
+                                {{ end }}
                                 <li>
                                     <a href="{{ .RelPermalink }}"
                                        class="group flex flex-col rounded-xl p-3 -mx-3 transition hover:bg-zinc-50 dark:hover:bg-zinc-800/50">
+                                        {{ if $cover }}
+                                        <img src="{{ $cover.RelPermalink }}" alt="{{ .Title }}" class="w-full h-32 rounded-lg object-cover mb-2">
+                                        {{ end }}
                                         <span class="text-sm font-medium text-zinc-900 dark:text-zinc-50 group-hover:text-teal-500">
                                             {{ .Title }}
                                         </span>

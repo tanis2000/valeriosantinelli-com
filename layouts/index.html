@@ -7,9 +7,11 @@
                     <h1 class="text-4xl font-bold tracking-tight text-zinc-800 dark:text-zinc-100 sm:text-5xl">
                         Entrepreneur, game developer, guitar player and writer.</h1>
                     <p class="mt-6 text-base text-zinc-600 dark:text-zinc-400">
-                        I am currently the CTO at Altralogica s.r.l., where I lead the team that develops mobile apps,
+                        I am currently the <strong>CTO at Altralogica s.r.l.</strong>, where I lead the team that
+                        develops mobile apps,
                         web and desktop applications and videogames. I've been making games and tools for a very long
-                        time, and I am a professional guitar player, composer and producer.
+                        time, and I am a <strong>professional guitar player</strong>, <strong>composer</strong> and
+                        <strong>producer</strong>.
                     </p>
                     <div class="mt-6 flex gap-6 text-2xl">
                         <!-- Twitter -->
@@ -83,11 +85,15 @@
                                             class="h-4 w-0.5 rounded-full bg-zinc-200 dark:bg-zinc-500"></span></span>{{
                                     .Date.Format "January 2, 2006" }}</time>
                                 {{ if .Params.coverImage }}
-                                <div class="relative z-10 mb-3 w-full overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800">
-                                    <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}" class="w-full object-cover h-40">
+                                <div
+                                    class="relative z-10 mb-3 w-full overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800">
+                                    <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}"
+                                        class="w-full object-cover h-40">
                                 </div>
                                 {{ end }}
-                                <p class="relative z-10 mt-2 text-sm text-zinc-600 group-hover:text-zinc-800 dark:text-zinc-300 dark:group-hover:text-zinc-100">{{ .Summary | plainify | htmlUnescape }}</p>
+                                <p
+                                    class="relative z-10 mt-2 text-sm text-zinc-600 group-hover:text-zinc-800 dark:text-zinc-300 dark:group-hover:text-zinc-100">
+                                    {{ .Summary | plainify | htmlUnescape }}</p>
                                 <div aria-hidden="true"
                                     class="relative z-10 mt-4 flex items-center text-sm font-medium text-teal-500">Read
                                     article<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
@@ -164,53 +170,53 @@
                                     <span class="ml-3">Skills & Companies</span>
                                 </h2>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                  <strong>Mobile</strong><br />
+                                    <strong>Mobile</strong><br />
                                     {{ if .Site.Params.skills.mobile }}
-                                        {{ range .Site.Params.skills.mobile }}
-                                            {{ . }}<br>
-                                        {{ end }}
+                                    {{ range .Site.Params.skills.mobile }}
+                                    {{ . }}<br>
+                                    {{ end }}
                                     {{ else }}
-                                        <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                  <strong>Frontend</strong><br />
+                                    <strong>Frontend</strong><br />
                                     {{ if .Site.Params.skills.frontend }}
-                                        {{ range .Site.Params.skills.frontend }}
-                                            {{ . }}<br>
-                                        {{ end }}
+                                    {{ range .Site.Params.skills.frontend }}
+                                    {{ . }}<br>
+                                    {{ end }}
                                     {{ else }}
-                                        <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                  <strong>Backend</strong><br />
+                                    <strong>Backend</strong><br />
                                     {{ if .Site.Params.skills.backend }}
-                                        {{ range .Site.Params.skills.backend }}
-                                            {{ . }}<br>
-                                        {{ end }}
+                                    {{ range .Site.Params.skills.backend }}
+                                    {{ . }}<br>
+                                    {{ end }}
                                     {{ else }}
-                                        <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                  <strong>Games</strong><br />
+                                    <strong>Games</strong><br />
                                     {{ if .Site.Params.skills.games }}
-                                        {{ range .Site.Params.skills.games }}
-                                            {{ . }}<br>
-                                        {{ end }}
+                                    {{ range .Site.Params.skills.games }}
+                                    {{ . }}<br>
+                                    {{ end }}
                                     {{ else }}
-                                        <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                  <strong>Companies</strong><br />
+                                    <strong>Companies</strong><br />
                                     {{ if .Site.Params.companies }}
-                                        {{ range .Site.Params.companies }}
-                                            {{ . }}<br>
-                                        {{ end }}
+                                    {{ range .Site.Params.companies }}
+                                    {{ . }}<br>
+                                    {{ end }}
                                     {{ else }}
-                                        <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
                                     {{ end }}
                                 </p>
                             </div>

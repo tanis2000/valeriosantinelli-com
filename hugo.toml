@@ -12,3 +12,11 @@ games = ["Unity", "Unreal Engine", "Godot", "Homemade C engine"]
 
 [markup.goldmark.renderer]
 unsafe = true
+
+[security]
+  [security.node]
+    [security.node.permissions]
+      allowaddons = ['tailwindcss', 'postcss']
+      allowchildprocess = ['tailwindcss', 'postcss']
+      allowworker = ['tailwindcss', 'postcss']
+

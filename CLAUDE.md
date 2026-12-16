@@ -23,7 +23,7 @@ Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspir
   * `games/list.html`: games-specific two-column layout (content + sticky game list with covers).
   * `index.html`: homepage with bio, recent articles, skills and companies.
   * `partials/header.html`, `footer.html`, `menu.html`: navigation (the menu is recursive, so nested pages such as games appear under their section).
-* `docs/`: original migration plan, walkthrough and `Project History.md` (decisions, backlog, known tech debt).
+* `docs/`: original migration plan, walkthrough and `project-history.md` (decisions, backlog, known tech debt).
 * `.github/workflows/deploy.yml`: build and FTP deploy to OVH on push to `main`.
 
 ## Conventions
@@ -31,6 +31,11 @@ Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspir
 * **Optional frontmatter** (`date`, `coverImage`, etc.) must be wrapped in `{{ if }}` so missing values leave no empty elements.
 * **Markdown** allows raw HTML (`markup.goldmark.renderer.unsafe = true`). Long-form text uses the `prose` / `dark:prose-invert` classes.
 * Templates use 4-space indentation. New content comes from `archetypes/default.md` (TOML frontmatter, `draft = true`).
+* Files in `docs/` use kebab-case names (`my-document.md`).
+
+## Git Workflow
+* **Always commit each new complete unit of work** as soon as it is done and verified (e.g. one fix, one feature, one refactor, one docs update). Do not leave finished work uncommitted, and do not batch unrelated changes into one commit.
+* Pushing is separate: only push when asked. Pushing to `main` triggers a production deploy.
 
 ## Deployment
 Pushing to `main` triggers the GitHub Action, which builds with `hugo --minify` and uploads `public/` to OVH over FTP. Required repository secrets: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. Keep this pipeline unchanged unless asked.

@@ -38,7 +38,7 @@ Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspir
 * Pushing is separate: only push when asked. Pushing to `main` triggers a production deploy.
 
 ## Deployment
-Pushing to `main` triggers the GitHub Action, which builds with `hugo --minify` and uploads `public/` to OVH over FTP. Required repository secrets: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. Keep this pipeline unchanged unless asked.
+Pushing to `main` triggers the GitHub Action, which builds with `hugo --minify` and uploads `public/` to the `/valeriosantinelli/` folder on OVH over FTP (`server-dir`). The sync only deletes files it previously uploaded, so other server folders such as `misc/` are preserved; never enable `dangerous-clean-slate`. Required repository secrets: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. Keep this pipeline unchanged unless asked.
 
 ## Git-ignored / leftover files
 `public/`, `resources/_gen/`, `.hugo_build.lock`, and the WordPress migration leftovers (`wp_export.xml`, `wp-md-export/`, `download_wp.py`) are ignored. Do not read or edit the migration files unless asked. If a build fails after an interruption, delete `.hugo_build.lock`.

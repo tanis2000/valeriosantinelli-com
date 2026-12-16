@@ -46,4 +46,7 @@ jobs:
         username: ${{ secrets.FTP_USERNAME }}
         password: ${{ secrets.FTP_PASSWORD }}
         local-dir: ./public/
+        server-dir: /valeriosantinelli/
+        # Only files tracked in the sync state are ever deleted, so untracked
+        # folders on the server (e.g. misc/) are preserved. Never enable clean-slate.
         dangerous-clean-slate: false

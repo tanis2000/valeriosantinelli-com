@@ -1,228 +1,220 @@
 {{ define "main" }}
-<div class="sm:px-8 mt-9">
-    <div class="mx-auto w-full max-w-7xl lg:px-8">
-        <div class="relative px-4 sm:px-8 lg:px-12">
-            <div class="mx-auto max-w-2xl lg:max-w-5xl">
-                <div class="max-w-2xl">
-                    <h1 class="text-4xl font-bold tracking-tight text-zinc-800 dark:text-zinc-100 sm:text-5xl">
-                        Entrepreneur, game developer, guitar player and writer.</h1>
-                    <p class="mt-6 text-base text-zinc-600 dark:text-zinc-400">
-                        I am currently the <strong>CTO at Altralogica s.r.l.</strong>, where I lead the team that
-                        develops mobile apps,
-                        web and desktop applications and videogames. I've been making games and tools for a very long
-                        time, and I am a <strong>professional guitar player</strong>, <strong>composer</strong> and
-                        <strong>producer</strong>.
-                    </p>
-                    <div class="mt-6 flex gap-6 text-2xl">
-                        <!-- Twitter -->
-                        <a href="https://x.com/santinellival" class="group -m-1 p-1" aria-label="Follow on Twitter">
-                            <i
-                                class="fi fi-brands-twitter text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-                        </a>
-                        <!-- Instagram -->
-                        <a href="https://instagram.com/valeriosantinelli" class="group -m-1 p-1"
-                            aria-label="Follow on Instagram">
-                            <i
-                                class="fi fi-brands-instagram text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-                        </a>
-                        <!-- GitHub -->
-                        <a href="https://github.com/tanis2000" class="group -m-1 p-1" aria-label="Follow on GitHub">
-                            <i
-                                class="fi fi-brands-github text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-                        </a>
-                        <!-- LinkedIn -->
-                        <a href="https://linkedin.com/in/valeriosantinelli" class="group -m-1 p-1"
-                            aria-label="Follow on LinkedIn">
-                            <i
-                                class="fi fi-brands-linkedin text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-                        </a>
-                    </div>
-                </div>
+<div class="max-w-2xl">
+    <h1 class="text-4xl font-bold tracking-tight text-zinc-800 dark:text-zinc-100 sm:text-5xl">
+        Entrepreneur, game developer, guitar player and writer.</h1>
+    <p class="mt-6 text-base text-zinc-600 dark:text-zinc-400">
+        I am currently the <strong>CTO at Altralogica s.r.l.</strong>, where I lead the team that
+        develops mobile apps,
+        web and desktop applications and videogames. I've been making games and tools for a very long
+        time, and I am a <strong>professional guitar player</strong>, <strong>composer</strong> and
+        <strong>producer</strong>.
+    </p>
+    <div class="mt-6 flex gap-6 text-2xl">
+        <!-- Twitter -->
+        <a href="https://x.com/santinellival" class="group -m-1 p-1" aria-label="Follow on Twitter">
+            <i
+                class="fi fi-brands-twitter text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
+        </a>
+        <!-- Instagram -->
+        <a href="https://instagram.com/valeriosantinelli" class="group -m-1 p-1"
+            aria-label="Follow on Instagram">
+            <i
+                class="fi fi-brands-instagram text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
+        </a>
+        <!-- GitHub -->
+        <a href="https://github.com/tanis2000" class="group -m-1 p-1" aria-label="Follow on GitHub">
+            <i
+                class="fi fi-brands-github text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/in/valeriosantinelli" class="group -m-1 p-1"
+            aria-label="Follow on LinkedIn">
+            <i
+                class="fi fi-brands-linkedin text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
+        </a>
+    </div>
+</div>
 
-                <!-- Image Carousel Placeholder -->
-                <div class="mt-16 sm:mt-20">
-                    <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
-                        <div
-                            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
-                            <img src="{{ "images/tech_1771936246097.png" | relURL }}" alt="Abstract illustration representing technology"
-                                class="absolute inset-0 h-full w-full object-cover">
-                        </div>
-                        <div
-                            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
-                            <img src="{{ "images/music_1771936275635.png" | relURL }}" alt="Abstract illustration representing music"
-                                class="absolute inset-0 h-full w-full object-cover">
-                        </div>
-                        <div
-                            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
-                            <img src="{{ "images/games_1771936374799.png" | relURL }}" alt="Abstract illustration representing games"
-                                class="absolute inset-0 h-full w-full object-cover">
-                        </div>
-                        <div
-                            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
-                            <img src="{{ "images/writing_1771936404933.png" | relURL }}" alt="Abstract illustration representing writing"
-                                class="absolute inset-0 h-full w-full object-cover">
-                        </div>
-                    </div>
-                </div>
+<!-- Image Carousel Placeholder -->
+<div class="mt-16 sm:mt-20">
+    <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
+        <div
+            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
+            <img src="{{ "images/tech_1771936246097.png" | relURL }}" alt="Abstract illustration representing technology"
+                class="absolute inset-0 h-full w-full object-cover">
+        </div>
+        <div
+            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
+            <img src="{{ "images/music_1771936275635.png" | relURL }}" alt="Abstract illustration representing music"
+                class="absolute inset-0 h-full w-full object-cover">
+        </div>
+        <div
+            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
+            <img src="{{ "images/games_1771936374799.png" | relURL }}" alt="Abstract illustration representing games"
+                class="absolute inset-0 h-full w-full object-cover">
+        </div>
+        <div
+            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
+            <img src="{{ "images/writing_1771936404933.png" | relURL }}" alt="Abstract illustration representing writing"
+                class="absolute inset-0 h-full w-full object-cover">
+        </div>
+    </div>
+</div>
 
-                <!-- Articles and Resume setup -->
-                <div class="mt-24 md:mt-28">
-                    <div class="mx-auto grid max-w-xl grid-cols-1 gap-y-20 lg:max-w-none lg:grid-cols-2">
-                        <div class="flex flex-col gap-16">
-                            {{ range first 3 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
-                            <article class="group relative flex flex-col items-start justify-between">
-                                <h2 class="text-base font-semibold tracking-tight text-zinc-800 dark:text-zinc-100">
-                                    <div
-                                        class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-zinc-100 opacity-0 transition group-hover:scale-100 group-hover:opacity-100 dark:bg-zinc-800/50 sm:-inset-x-6 sm:rounded-2xl">
-                                    </div>
-                                    <a href="{{ .RelPermalink }}"><span
-                                            class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span
-                                            class="relative z-10">{{ .Title }}</span></a>
-                                </h2>
-                                <time
-                                    class="relative z-10 order-first mb-3 flex items-center text-sm text-zinc-500 group-hover:text-zinc-700 dark:text-zinc-400 pl-3.5"><span
-                                        class="absolute inset-y-0 left-0 flex items-center" aria-hidden="true"><span
-                                            class="h-4 w-0.5 rounded-full bg-zinc-200 dark:bg-zinc-500"></span></span>{{
-                                    .Date.Format "January 2, 2006" }}</time>
-                                {{ if .Params.coverImage }}
-                                <div
-                                    class="relative z-10 mb-3 w-full overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800">
-                                    <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}"
-                                        class="w-full object-cover h-40">
-                                </div>
-                                {{ end }}
-                                <p
-                                    class="relative z-10 mt-2 text-sm text-zinc-600 group-hover:text-zinc-800 dark:text-zinc-300 dark:group-hover:text-zinc-100">
-                                    {{ .Summary | plainify | htmlUnescape }}</p>
-                                <div aria-hidden="true"
-                                    class="relative z-10 mt-4 flex items-center text-sm font-medium text-teal-500">Read
-                                    article<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
-                                        class="ml-1 h-4 w-4 stroke-current">
-                                        <path d="M6.75 5.75 9.25 8l-2.5 2.25" stroke-width="1.5" stroke-linecap="round"
-                                            stroke-linejoin="round"></path>
-                                    </svg></div>
-                            </article>
+<!-- Articles and Resume setup -->
+<div class="mt-24 md:mt-28">
+    <div class="mx-auto grid max-w-xl grid-cols-1 gap-y-20 lg:max-w-none lg:grid-cols-2">
+        <div class="flex flex-col gap-16">
+            {{ range first 3 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+            <article class="group relative flex flex-col items-start justify-between">
+                <h2 class="text-base font-semibold tracking-tight text-zinc-800 dark:text-zinc-100">
+                    <div
+                        class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-zinc-100 opacity-0 transition group-hover:scale-100 group-hover:opacity-100 dark:bg-zinc-800/50 sm:-inset-x-6 sm:rounded-2xl">
+                    </div>
+                    <a href="{{ .RelPermalink }}"><span
+                            class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span
+                            class="relative z-10">{{ .Title }}</span></a>
+                </h2>
+                <time
+                    class="relative z-10 order-first mb-3 flex items-center text-sm text-zinc-500 group-hover:text-zinc-700 dark:text-zinc-400 pl-3.5"><span
+                        class="absolute inset-y-0 left-0 flex items-center" aria-hidden="true"><span
+                            class="h-4 w-0.5 rounded-full bg-zinc-200 dark:bg-zinc-500"></span></span>{{
+                    .Date.Format "January 2, 2006" }}</time>
+                {{ if .Params.coverImage }}
+                <div
+                    class="relative z-10 mb-3 w-full overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800">
+                    <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}"
+                        class="w-full object-cover h-40">
+                </div>
+                {{ end }}
+                <p
+                    class="relative z-10 mt-2 text-sm text-zinc-600 group-hover:text-zinc-800 dark:text-zinc-300 dark:group-hover:text-zinc-100">
+                    {{ .Summary | plainify | htmlUnescape }}</p>
+                <div aria-hidden="true"
+                    class="relative z-10 mt-4 flex items-center text-sm font-medium text-teal-500">Read
+                    article<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                        class="ml-1 h-4 w-4 stroke-current">
+                        <path d="M6.75 5.75 9.25 8l-2.5 2.25" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round"></path>
+                    </svg></div>
+            </article>
+            {{ end }}
+        </div>
+        <div class="space-y-10 lg:pl-16 xl:pl-24">
+            <!-- Games Section -->
+            <!--
+            <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
+                <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="h-6 w-6 flex-none">
+                        <path
+                            d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
+                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500">
+                        </path>
+                        <path
+                            d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
+                            class="stroke-zinc-400 dark:stroke-zinc-500"></path>
+                    </svg>
+                    <span class="ml-3">Games</span>
+                </h2>
+                <div class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+                    {{ $gamesPage := $.Site.GetPage "/games" }}
+                    {{ $gamePages := where .Site.RegularPages "Section" "games" }}
+                    {{ if and $gamesPage (not $gamePages) }}
+                        <p class="mb-4">{{ $gamesPage.Content | safeHTML }}</p>
+                    {{ end }}
+                    <div class="space-y-4">
+                        {{ range first 5 (where .Site.RegularPages "Section" "games").ByDate.Reverse }}
+                        <div class="relative flex items-start gap-4 rounded-lg p-4 hover:bg-zinc-50 dark:hover:bg-zinc-800/50 sm:rounded-xl">
+                            <a href="{{ .RelPermalink }}" class="absolute inset-0 z-10"></a>
+                            {{ if .Params.coverImage }}
+                            <div class="relative z-10 flex-none w-16 h-16 overflow-hidden rounded-lg bg-zinc-100 dark:bg-zinc-800">
+                                <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}" class="w-full h-full object-cover">
+                            </div>
                             {{ end }}
-                        </div>
-                        <div class="space-y-10 lg:pl-16 xl:pl-24">
-                            <!-- Games Section -->
-                            <!--
-                            <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
-                                <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
-                                        stroke-linejoin="round" aria-hidden="true" class="h-6 w-6 flex-none">
-                                        <path
-                                            d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
-                                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500">
-                                        </path>
-                                        <path
-                                            d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
-                                            class="stroke-zinc-400 dark:stroke-zinc-500"></path>
-                                    </svg>
-                                    <span class="ml-3">Games</span>
-                                </h2>
-                                <div class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    {{ $gamesPage := $.Site.GetPage "/games" }}
-                                    {{ $gamePages := where .Site.RegularPages "Section" "games" }}
-                                    {{ if and $gamesPage (not $gamePages) }}
-                                        <p class="mb-4">{{ $gamesPage.Content | safeHTML }}</p>
-                                    {{ end }}
-                                    <div class="space-y-4">
-                                        {{ range first 5 (where .Site.RegularPages "Section" "games").ByDate.Reverse }}
-                                        <div class="relative flex items-start gap-4 rounded-lg p-4 hover:bg-zinc-50 dark:hover:bg-zinc-800/50 sm:rounded-xl">
-                                            <a href="{{ .RelPermalink }}" class="absolute inset-0 z-10"></a>
-                                            {{ if .Params.coverImage }}
-                                            <div class="relative z-10 flex-none w-16 h-16 overflow-hidden rounded-lg bg-zinc-100 dark:bg-zinc-800">
-                                                <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}" class="w-full h-full object-cover">
-                                            </div>
-                                            {{ end }}
-                                            <div class="flex-1 min-w-0">
-                                                <h3 class="text-base font-semibold text-zinc-900 dark:text-zinc-100">
-                                                    <span class="absolute inset-0 z-20 rounded-lg"></span>
-                                                    <span class="relative z-10">{{ .Title }}</span>
-                                                </h3>
-                                                <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{{ .Summary | plainify | htmlUnescape }}</p>
-                                                <time class="mt-2 block text-xs text-zinc-400 dark:text-zinc-500">{{ .Date.Format "January 2, 2006" }}</time>
-                                            </div>
-                                        </div>
-                                        {{ end }}
-                                        {{ if not (where .Site.RegularPages "Section" "games") }}
-                                        <p class="text-zinc-500 dark:text-zinc-400 italic">No games available</p>
-                                        {{ end }}
-                                    </div>
-                                </div>
-                            </div>
-                            -->
-
-                            <!-- Skills & Companies Card -->
-                            <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
-                                <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
-                                        stroke-linejoin="round" aria-hidden="true" class="h-6 w-6 flex-none">
-                                        <path
-                                            d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
-                                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500">
-                                        </path>
-                                        <path
-                                            d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
-                                            class="stroke-zinc-400 dark:stroke-zinc-500"></path>
-                                    </svg>
-                                    <span class="ml-3">Skills & Companies</span>
-                                </h2>
-                                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    <strong>Mobile</strong><br />
-                                    {{ if .Site.Params.skills.mobile }}
-                                    {{ range .Site.Params.skills.mobile }}
-                                    {{ . }}<br>
-                                    {{ end }}
-                                    {{ else }}
-                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                                    {{ end }}
-                                </p>
-                                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    <strong>Frontend</strong><br />
-                                    {{ if .Site.Params.skills.frontend }}
-                                    {{ range .Site.Params.skills.frontend }}
-                                    {{ . }}<br>
-                                    {{ end }}
-                                    {{ else }}
-                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                                    {{ end }}
-                                </p>
-                                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    <strong>Backend</strong><br />
-                                    {{ if .Site.Params.skills.backend }}
-                                    {{ range .Site.Params.skills.backend }}
-                                    {{ . }}<br>
-                                    {{ end }}
-                                    {{ else }}
-                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                                    {{ end }}
-                                </p>
-                                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    <strong>Games</strong><br />
-                                    {{ if .Site.Params.skills.games }}
-                                    {{ range .Site.Params.skills.games }}
-                                    {{ . }}<br>
-                                    {{ end }}
-                                    {{ else }}
-                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                                    {{ end }}
-                                </p>
-                                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                                    <strong>Companies</strong><br />
-                                    {{ if .Site.Params.companies }}
-                                    {{ range .Site.Params.companies }}
-                                    {{ . }}<br>
-                                    {{ end }}
-                                    {{ else }}
-                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                                    {{ end }}
-                                </p>
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-base font-semibold text-zinc-900 dark:text-zinc-100">
+                                    <span class="absolute inset-0 z-20 rounded-lg"></span>
+                                    <span class="relative z-10">{{ .Title }}</span>
+                                </h3>
+                                <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{{ .Summary | plainify | htmlUnescape }}</p>
+                                <time class="mt-2 block text-xs text-zinc-400 dark:text-zinc-500">{{ .Date.Format "January 2, 2006" }}</time>
                             </div>
                         </div>
+                        {{ end }}
+                        {{ if not (where .Site.RegularPages "Section" "games") }}
+                        <p class="text-zinc-500 dark:text-zinc-400 italic">No games available</p>
+                        {{ end }}
                     </div>
                 </div>
+            </div>
+            -->
+
+            <!-- Skills & Companies Card -->
+            <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
+                <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="h-6 w-6 flex-none">
+                        <path
+                            d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
+                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500">
+                        </path>
+                        <path
+                            d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
+                            class="stroke-zinc-400 dark:stroke-zinc-500"></path>
+                    </svg>
+                    <span class="ml-3">Skills & Companies</span>
+                </h2>
+                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+                    <strong>Mobile</strong><br />
+                    {{ if .Site.Params.skills.mobile }}
+                    {{ range .Site.Params.skills.mobile }}
+                    {{ . }}<br>
+                    {{ end }}
+                    {{ else }}
+                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
+                    {{ end }}
+                </p>
+                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+                    <strong>Frontend</strong><br />
+                    {{ if .Site.Params.skills.frontend }}
+                    {{ range .Site.Params.skills.frontend }}
+                    {{ . }}<br>
+                    {{ end }}
+                    {{ else }}
+                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
+                    {{ end }}
+                </p>
+                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+                    <strong>Backend</strong><br />
+                    {{ if .Site.Params.skills.backend }}
+                    {{ range .Site.Params.skills.backend }}
+                    {{ . }}<br>
+                    {{ end }}
+                    {{ else }}
+                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
+                    {{ end }}
+                </p>
+                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+                    <strong>Games</strong><br />
+                    {{ if .Site.Params.skills.games }}
+                    {{ range .Site.Params.skills.games }}
+                    {{ . }}<br>
+                    {{ end }}
+                    {{ else }}
+                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
+                    {{ end }}
+                </p>
+                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+                    <strong>Companies</strong><br />
+                    {{ if .Site.Params.companies }}
+                    {{ range .Site.Params.companies }}
+                    {{ . }}<br>
+                    {{ end }}
+                    {{ else }}
+                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
+                    {{ end }}
+                </p>
             </div>
         </div>
     </div>

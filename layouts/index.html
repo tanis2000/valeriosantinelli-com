@@ -1,13 +1,13 @@
 {{ define "main" }}
 <div class="max-w-2xl">
     <h1 class="text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl">
-        Entrepreneur, game developer, guitar player and writer.</h1>
+        Entrepreneur, AI and game developer, guitar player and writer.</h1>
     <p class="mt-6 text-base text-zinc-700 dark:text-zinc-300">
         I am currently the <strong>CTO at Altralogica s.r.l.</strong>, where I lead the team that
         develops mobile apps,
         web and desktop applications and videogames. I've been making games and tools for a very long
         time, and I am a <strong>professional guitar player</strong>, <strong>composer</strong> and
-        <strong>producer</strong>.
+        <strong>producer</strong>. I also design and build products powered by <strong>AI and large language models</strong>, from first prototypes to production.
     </p>
     <div class="mt-6 flex flex-wrap gap-3">
         {{ range slice
@@ -102,7 +102,7 @@
                     <span class="ml-3">Skills</span>
                 </h2>
                 <dl class="mt-4 space-y-4">
-                    {{ range slice (dict "label" "Mobile" "items" .mobile) (dict "label" "Frontend" "items" .frontend) (dict "label" "Backend" "items" .backend) (dict "label" "Games" "items" .games) }}
+                    {{ range slice (dict "label" "AI" "items" .ai) (dict "label" "Mobile" "items" .mobile) (dict "label" "Frontend" "items" .frontend) (dict "label" "Backend" "items" .backend) (dict "label" "Games" "items" .games) }}
                     {{ if .items }}
                     <div>
                         <dt class="text-sm font-medium text-zinc-900 dark:text-zinc-50">{{ .label }}</dt>

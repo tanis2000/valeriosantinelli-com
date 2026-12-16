@@ -1,8 +1,8 @@
 {{ define "main" }}
-<div class="max-w-2xl">
+<div class="max-w-3xl">
     <h1 class="text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl">
         Entrepreneur, AI and game developer, guitar player and writer.</h1>
-    <p class="mt-6 text-base text-zinc-700 dark:text-zinc-300">
+    <p class="mt-6 max-w-2xl text-base text-zinc-700 dark:text-zinc-300">
         I am currently the <strong>CTO at Altralogica s.r.l.</strong>, where I lead the team that
         develops mobile apps,
         web and desktop applications and videogames. I've been making games and tools for a very long
@@ -22,30 +22,19 @@
     </div>
 </div>
 
-<!-- Image Carousel Placeholder -->
+<!-- Image strip -->
 <div class="mt-16 sm:mt-20">
-    <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
-        <div
-            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
-            <img src="{{ "images/tech_1771936246097.png" | relURL }}" alt="Abstract illustration representing technology"
-                class="absolute inset-0 h-full w-full object-cover">
-        </div>
-        <div
-            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
-            <img src="{{ "images/music_1771936275635.png" | relURL }}" alt="Abstract illustration representing music"
-                class="absolute inset-0 h-full w-full object-cover">
-        </div>
-        <div
-            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
-            <img src="{{ "images/games_1771936374799.png" | relURL }}" alt="Abstract illustration representing games"
-                class="absolute inset-0 h-full w-full object-cover">
-        </div>
-        <div
-            class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
-            <img src="{{ "images/writing_1771936404933.png" | relURL }}" alt="Abstract illustration representing writing"
-                class="absolute inset-0 h-full w-full object-cover">
-        </div>
-    </div>
+    <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+        {{ range $i, $img := slice
+            (dict "file" "tech_1771936246097.png" "alt" "Abstract illustration representing technology")
+            (dict "file" "music_1771936275635.png" "alt" "Abstract illustration representing music")
+            (dict "file" "games_1771936374799.png" "alt" "Abstract illustration representing games")
+            (dict "file" "writing_1771936404933.png" "alt" "Abstract illustration representing writing") }}
+        <li class="relative aspect-[9/10] overflow-hidden rounded-xl bg-zinc-100 ring-1 ring-zinc-900/5 dark:bg-zinc-800 dark:ring-white/10 sm:rounded-2xl {{ if eq (mod $i 2) 0 }}sm:rotate-2{{ else }}sm:-rotate-2{{ end }}">
+            <img src="{{ printf "images/%s" $img.file | relURL }}" alt="{{ $img.alt }}" class="absolute inset-0 h-full w-full object-cover">
+        </li>
+        {{ end }}
+    </ul>
 </div>
 
 <!-- Articles and Resume setup -->

@@ -8,12 +8,12 @@
                     {{ .Title }}</h1>
                 {{ if .Date }}
                 <time
-                    class="order-first flex items-center text-base text-zinc-500 dark:text-zinc-400"><span
+                    class="order-first flex items-center text-base text-zinc-600 dark:text-zinc-400"><span
                         class="h-4 w-0.5 rounded-full bg-zinc-300 dark:bg-zinc-400"></span><span
                         class="ml-3">{{ .Date.Format "January 2, 2006" }}</span></time>
                 {{ end }}
             </header>
-            <div class="mt-8 prose prose-zinc dark:prose-invert">
+            <div class="mt-8 prose prose-zinc dark:prose-invert prose-a:text-teal-700 dark:prose-a:text-teal-400">
                 {{ .Content }}
             </div>
         </article>

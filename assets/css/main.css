@@ -25,34 +25,3 @@
 @source "../../layouts";
 
 @custom-variant dark (&:where(.dark, .dark *));
-
-/* Dark mode contrast fixes for better accessibility */
-.dark-mode-contrast {
-  /* Ensure text on dark backgrounds meets 4.5:1 ratio */
-  color: hsl(var(--tw-text-color) / var(--tw-text-opacity));
-}
-
-.dark .dark-mode-contrast {
-  /* Dark mode text colors - zinc-50 for primary text */
-  --tw-text-color: 240 10% 96%;
-}
-
-/* Link colors in dark mode */
-.dark a {
-  color: #60a5fa !important;
-}
-
-.dark a:hover {
-  color: #3b82f6 !important;
-}
-
-/* Header and footer dark mode */
-.dark header,
-.dark footer {
-/*  background-color: #000000 !important;*/
-}
-
-.dark header h1,
-.dark footer h1 {
-  color: #f4f4f5 !important;
-}

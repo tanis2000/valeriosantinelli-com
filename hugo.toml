@@ -5,7 +5,7 @@ title = 'Valerio Santinelli'
 [params]
 companies = ["ABB","BPM","Lavazza","Sofim Gefina","Yamaha","Synlab","Kymco","CSI Piemonte","SDA Bocconi","Hearst Magazines","Fujitsu","Bitmama","Multiplayer.it","Register.it","Reply","Claber","Comac","Deutsche Telekom","Ascom","Comune di Verona","Publifarm","Oval","Guardia di Finanza","GMP","Gruppo Pozzi","Value Partners","Nadir","Magnetic Media"]
 [params.skills]
-ai = ["LLM integration", "AI agents", "RAG", "Prompt engineering", "Evals", "Claude API"]
+ai = ["LLM integration", "AI agents", "Prompt engineering", "Evals", "Claude API", "Local and open models", "MCP servers and tools integrations", "Multimodal", "AI-assisted development"]
 mobile = ["iOS", "Android"]
 frontend = ["JavaScript", "C#", "Angular","React","Vue"]
 backend = ["C#", "C/C++", "Java", "Windows API", "QT", "Eclipse RCP", "Spring Boot", "SQL RDBMS", "NO-SQL Technologies"]

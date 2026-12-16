@@ -1,0 +1,39 @@
+# Valerio Santinelli - Personal Website
+
+Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspired by the TailwindUI "Spotlight" template (custom-built, not the paid template).
+
+## Tech Stack
+* **Static site generator**: [Hugo](https://gohugo.io/) Extended (version not pinned; CI uses `latest`)
+* **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) + `@tailwindcss/typography`, processed by PostCSS (`@tailwindcss/postcss`)
+* **Package manager**: pnpm (`pnpm-lock.yaml`).  CI uses pnpm too (`pnpm install --frozen-lockfile`).
+
+## Commands
+* `pnpm install`: install dependencies (required before Hugo can build the CSS).
+* `hugo server`: local dev server with live reload.
+* `hugo --minify`: production build into `public/` (what CI runs).
+* There are no tests or linters. Verify changes by building and checking pages in the browser, in both light and dark mode.
+
+## Project Structure
+* `hugo.toml`: site config and homepage data (`params.companies`, `params.skills.*`). Also whitelists node permissions for tailwindcss/postcss under `[security.node]`; keep those when changing the CSS pipeline.
+* `assets/css/main.css`: Tailwind v4 entry (`@import "tailwindcss"`, typography plugin, `@source` for `content/` and `layouts/`, custom `dark` variant).
+* `content/`: Markdown content by section: `blog/`, `games/`, `music/`, `writing/`, plus `about.md`. Each game is a page bundle (`content/games/<slug>/`) with cover images in an `images/` subfolder, referenced by the `coverImage` frontmatter param.
+* `layouts/`:
+  * `_default/baseof.html`: base shell and dark-mode init script.
+  * `_default/list.html`, `_default/single.html`: generic section list and article templates.
+  * `games/list.html`: games-specific two-column layout (content + sticky game list with covers).
+  * `index.html`: homepage with bio, recent articles, skills and companies.
+  * `partials/header.html`, `footer.html`, `menu.html`: navigation (the menu is recursive, so nested pages such as games appear under their section).
+* `docs/`: original migration plan, walkthrough and `Project History.md` (decisions, backlog, known tech debt).
+* `.github/workflows/deploy.yml`: build and FTP deploy to OVH on push to `main`.
+
+## Conventions
+* **Dark mode**: class-based. A script in `baseof.html` toggles the `dark` class on `<html>` from `localStorage.theme`, falling back to `prefers-color-scheme`. Use `dark:` variants, and keep text contrast at WCAG AA (4.5:1). `main.css` forces link colors in dark mode with `!important`.
+* **Optional frontmatter** (`date`, `coverImage`, etc.) must be wrapped in `{{ if }}` so missing values leave no empty elements.
+* **Markdown** allows raw HTML (`markup.goldmark.renderer.unsafe = true`). Long-form text uses the `prose` / `dark:prose-invert` classes.
+* Templates use 4-space indentation. New content comes from `archetypes/default.md` (TOML frontmatter, `draft = true`).
+
+## Deployment
+Pushing to `main` triggers the GitHub Action, which builds with `hugo --minify` and uploads `public/` to OVH over FTP. Required repository secrets: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. Keep this pipeline unchanged unless asked.
+
+## Git-ignored / leftover files
+`public/`, `resources/_gen/`, `.hugo_build.lock`, and the WordPress migration leftovers (`wp_export.xml`, `wp-md-export/`, `download_wp.py`) are ignored. Do not read or edit the migration files unless asked. If a build fails after an interruption, delete `.hugo_build.lock`.

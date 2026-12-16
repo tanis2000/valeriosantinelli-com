@@ -28,7 +28,7 @@
             </header>
             {{ if and $isArticle .Params.coverImage }}
             <div class="mt-8 overflow-hidden rounded-2xl bg-zinc-100 dark:bg-zinc-800">
-                <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="" class="max-h-96 w-full object-cover">
+                <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}" class="max-h-96 w-full object-cover">
             </div>
             {{ end }}
             <div class="mt-8 prose prose-zinc dark:prose-invert prose-a:text-indigo-700 dark:prose-a:text-indigo-400">

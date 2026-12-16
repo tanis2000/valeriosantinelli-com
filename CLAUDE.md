@@ -14,15 +14,15 @@ Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspir
 * There are no tests or linters. Verify changes by building and checking pages in the browser, in both light and dark mode.
 
 ## Project Structure
-* `hugo.toml`: site config and homepage data (`params.companies`, `params.skills.*`). Also whitelists node permissions for tailwindcss/postcss under `[security.node]`; keep those when changing the CSS pipeline.
+* `hugo.toml`: site config, main menu and homepage data (`params.companies`, `params.skills.*`). Also whitelists node permissions for tailwindcss/postcss under `[security.node]`; keep those when changing the CSS pipeline.
 * `assets/css/main.css`: Tailwind v4 entry (`@import "tailwindcss"`, typography plugin, `@source` for `content/` and `layouts/`, custom `dark` variant).
 * `content/`: Markdown content by section: `blog/`, `games/`, `music/`, `writing/`, plus `about.md`. Each game is a page bundle (`content/games/<slug>/`) with cover images in an `images/` subfolder, referenced by the `coverImage` frontmatter param.
 * `layouts/`:
-  * `_default/baseof.html`: base shell and dark-mode init script.
+  * `_default/baseof.html`: base shell, dark-mode init script and the shared page container (width, padding and top spacing) around every page's `main` block. Templates must not add their own container wrappers.
   * `_default/list.html`, `_default/single.html`: generic section list and article templates.
   * `games/list.html`: games-specific two-column layout (content + sticky game list with covers).
   * `index.html`: homepage with bio, recent articles, skills and companies.
-  * `partials/header.html`, `footer.html`, `menu.html`: navigation (the menu is recursive, so nested pages such as games appear under their section).
+  * `partials/header.html`, `footer.html`, `nav-items.html`: navigation. Links come from `[[menus.main]]` in `hugo.toml` (add a section there to show it in the header and footer); `nav-items.html` renders the header `<li>` items with the active state.
 * `docs/`: original migration plan, walkthrough and `project-history.md` (decisions, backlog, known tech debt).
 * `.github/workflows/deploy.yml`: build and FTP deploy to OVH on push to `main`.
 

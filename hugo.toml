@@ -20,3 +20,27 @@ unsafe = true
       allowchildprocess = ['tailwindcss', 'postcss']
       allowworker = ['tailwindcss', 'postcss']
 
+[[menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 10
+
+[[menus.main]]
+name = "Articles"
+pageRef = "/blog"
+weight = 20
+
+[[menus.main]]
+name = "Games"
+pageRef = "/games"
+weight = 30
+
+[[menus.main]]
+name = "Music"
+pageRef = "/music"
+weight = 40
+
+[[menus.main]]
+name = "Writing"
+pageRef = "/writing"
+weight = 50

@@ -7,16 +7,10 @@
                         <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
                             <div
                                 class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm font-medium text-zinc-800 dark:text-zinc-200">
+                                {{ range .Site.Menus.main }}
                                 <a class="transition hover:text-teal-500 dark:hover:text-teal-400"
-                                    href="/about">About</a>
-                                <a class="transition hover:text-teal-500 dark:hover:text-teal-400"
-                                    href="/blog">Articles</a>
-                                <a class="transition hover:text-teal-500 dark:hover:text-teal-400"
-                                    href="/games">Games</a>
-                                <a class="transition hover:text-teal-500 dark:hover:text-teal-400"
-                                    href="/music">Music</a>
-                                <a class="transition hover:text-teal-500 dark:hover:text-teal-400"
-                                    href="/writing">Writing</a>
+                                    href="{{ .URL }}">{{ .Name }}</a>
+                                {{ end }}
                             </div>
                             <p class="text-sm text-zinc-500 dark:text-zinc-400">
                                 &copy; {{ now.Format "2006" }} {{ .Site.Title }}. All rights reserved.

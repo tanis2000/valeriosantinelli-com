@@ -1,0 +1,51 @@
+{{- $desc := .Description | default (cond .IsPage (.Summary | plainify | truncate 160) "") | default .Site.Params.description -}}
+{{- $desc = $desc | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- $isArticle := and .IsPage (in (slice "blog" "writing") .Section) -}}
+{{- $title := cond .IsHome .Site.Params.homeTitle (printf "%s - %s" .Title .Site.Title) -}}
+{{- $image := "" -}}
+{{- if and .IsPage .Params.coverImage -}}
+    {{- with .Resources.GetMatch (printf "images/%s" .Params.coverImage) -}}{{ $image = .Permalink }}{{- end -}}
+{{- end -}}
+{{- if not $image }}{{ $image = absURL "images/tech_1771936246097.png" }}{{ end -}}
+{{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+<meta name="robots" content="noindex, follow">
+{{- end }}
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="theme-color" content="#18181b">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="{{ cond $isArticle "article" "website" }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $image }}">
+{{- if and $isArticle .Date }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $image }}">
+<meta name="twitter:site" content="@santinellival">
+{{- with .OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}" href="{{ .Permalink }}">
+{{- else }}
+<link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | absURL }}">
+{{- end }}
+{{- if .IsHome }}
+{{ dict "@context" "https://schema.org" "@graph" (slice
+    (dict "@type" "WebSite" "name" .Site.Title "url" .Site.Home.Permalink)
+    (dict "@type" "Person" "name" .Site.Title "url" .Site.Home.Permalink "jobTitle" "CTO and founder" "worksFor" (dict "@type" "Organization" "name" "Altralogica s.r.l." "url" "http://www.altralogica.it") "sameAs" (slice "https://github.com/tanis2000" "https://linkedin.com/in/valeriosantinelli" "https://x.com/santinellival" "https://instagram.com/valeriosantinelli"))
+) | jsonify | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
+{{- else if $isArticle }}
+{{ $ld := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" $desc "image" $image "mainEntityOfPage" .Permalink "author" (dict "@type" "Person" "name" .Site.Title "url" .Site.Home.Permalink) -}}
+{{ if .Date }}{{ $ld = merge $ld (dict "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) }}{{ end -}}
+{{ $ld | jsonify | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
+{{- end }}
+{{- if not .IsHome }}
+{{ $items := slice }}
+{{ range $i, $p := .Ancestors.Reverse }}{{ if not $p.IsHome }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" $p.Title "item" $p.Permalink) }}{{ end }}{{ end }}
+{{ $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .Title "item" .Permalink) }}
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
+{{- end }}

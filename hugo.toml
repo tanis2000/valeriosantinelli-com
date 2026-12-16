@@ -3,6 +3,8 @@ locale = 'en-us'
 title = 'Valerio Santinelli'
 
 [params]
+homeTitle = 'Valerio Santinelli - CTO, AI and game developer, guitar player'
+description = "Personal site of Valerio Santinelli, CTO and founder of Altralogica: AI and LLM engineering, game development, music and writing, based in Bergamo, Italy."
 companies = ["ABB","BPM","Lavazza","Sofim Gefina","Yamaha","Synlab","Kymco","CSI Piemonte","SDA Bocconi","Hearst Magazines","Fujitsu","Bitmama","Multiplayer.it","Register.it","Reply","Claber","Comac","Deutsche Telekom","Ascom","Comune di Verona","Publifarm","Oval","Guardia di Finanza","GMP","Gruppo Pozzi","Value Partners","Nadir","Magnetic Media"]
 [params.skills]
 ai = ["LLM integration", "AI agents", "Prompt engineering", "Evals", "Claude API", "Local and open models", "MCP servers", "Multimodal", "AI-assisted development"]
@@ -45,3 +47,10 @@ weight = 40
 name = "Writing"
 pageRef = "/writing"
 weight = 50
+
+# Keep taxonomy pages (tags, categories) out of the sitemap; they are also noindex.
+[[cascade]]
+  [cascade.target]
+    kind = '{taxonomy,term}'
+  [cascade.sitemap]
+    disable = true

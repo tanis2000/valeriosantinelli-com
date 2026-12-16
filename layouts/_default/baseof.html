@@ -10,7 +10,6 @@
     {{ $css = $css | minify | fingerprint }}
     {{ end }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}">
-    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css">
     <script>
         // Inline dark mode toggle logic
         if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {

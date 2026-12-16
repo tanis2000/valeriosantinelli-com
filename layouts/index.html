@@ -9,29 +9,16 @@
         time, and I am a <strong>professional guitar player</strong>, <strong>composer</strong> and
         <strong>producer</strong>.
     </p>
-    <div class="mt-6 flex gap-6 text-2xl">
-        <!-- Twitter -->
-        <a href="https://x.com/santinellival" class="group -m-1 p-1" aria-label="Follow on Twitter">
-            <i
-                class="fi fi-brands-twitter text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
+    <div class="mt-6 flex gap-6">
+        {{ range slice
+            (dict "url" "https://x.com/santinellival" "label" "Follow on X" "icon" "x")
+            (dict "url" "https://instagram.com/valeriosantinelli" "label" "Follow on Instagram" "icon" "instagram")
+            (dict "url" "https://github.com/tanis2000" "label" "Follow on GitHub" "icon" "github")
+            (dict "url" "https://linkedin.com/in/valeriosantinelli" "label" "Follow on LinkedIn" "icon" "linkedin") }}
+        <a href="{{ .url }}" class="group -m-1 p-1" aria-label="{{ .label }}">
+            <span class="block text-zinc-500 transition group-hover:text-zinc-700 dark:text-zinc-400 dark:group-hover:text-zinc-300">{{ partial (printf "icons/%s.svg" .icon) . }}</span>
         </a>
-        <!-- Instagram -->
-        <a href="https://instagram.com/valeriosantinelli" class="group -m-1 p-1"
-            aria-label="Follow on Instagram">
-            <i
-                class="fi fi-brands-instagram text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-        </a>
-        <!-- GitHub -->
-        <a href="https://github.com/tanis2000" class="group -m-1 p-1" aria-label="Follow on GitHub">
-            <i
-                class="fi fi-brands-github text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-        </a>
-        <!-- LinkedIn -->
-        <a href="https://linkedin.com/in/valeriosantinelli" class="group -m-1 p-1"
-            aria-label="Follow on LinkedIn">
-            <i
-                class="fi fi-brands-linkedin text-zinc-500 transition group-hover:text-zinc-600 dark:text-zinc-400 dark:group-hover:text-zinc-300"></i>
-        </a>
+        {{ end }}
     </div>
 </div>
 
@@ -101,122 +88,79 @@
             {{ end }}
         </div>
         <div class="space-y-10 lg:pl-16 xl:pl-24">
-            <!-- Games Section -->
-            <!--
+            <!-- Skills -->
+            {{ with .Site.Params.skills }}
             <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
                 <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
-                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true" class="h-6 w-6 flex-none">
-                        <path
-                            d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
-                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500">
-                        </path>
-                        <path
-                            d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="h-6 w-6 flex-none">
+                        <path d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
+                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500"></path>
+                        <path d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
                             class="stroke-zinc-400 dark:stroke-zinc-500"></path>
                     </svg>
-                    <span class="ml-3">Games</span>
+                    <span class="ml-3">Skills</span>
                 </h2>
-                <div class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                    {{ $gamesPage := $.Site.GetPage "/games" }}
-                    {{ $gamePages := where .Site.RegularPages "Section" "games" }}
-                    {{ if and $gamesPage (not $gamePages) }}
-                        <p class="mb-4">{{ $gamesPage.Content | safeHTML }}</p>
-                    {{ end }}
-                    <div class="space-y-4">
-                        {{ range first 5 (where .Site.RegularPages "Section" "games").ByDate.Reverse }}
-                        <div class="relative flex items-start gap-4 rounded-lg p-4 hover:bg-zinc-50 dark:hover:bg-zinc-800/50 sm:rounded-xl">
-                            <a href="{{ .RelPermalink }}" class="absolute inset-0 z-10"></a>
-                            {{ if .Params.coverImage }}
-                            <div class="relative z-10 flex-none w-16 h-16 overflow-hidden rounded-lg bg-zinc-100 dark:bg-zinc-800">
-                                <img src="{{ .RelPermalink }}images/{{ .Params.coverImage }}" alt="{{ .Title }}" class="w-full h-full object-cover">
-                            </div>
-                            {{ end }}
-                            <div class="flex-1 min-w-0">
-                                <h3 class="text-base font-semibold text-zinc-900 dark:text-zinc-100">
-                                    <span class="absolute inset-0 z-20 rounded-lg"></span>
-                                    <span class="relative z-10">{{ .Title }}</span>
-                                </h3>
-                                <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{{ .Summary | plainify | htmlUnescape }}</p>
-                                <time class="mt-2 block text-xs text-zinc-400 dark:text-zinc-500">{{ .Date.Format "January 2, 2006" }}</time>
-                            </div>
-                        </div>
-                        {{ end }}
-                        {{ if not (where .Site.RegularPages "Section" "games") }}
-                        <p class="text-zinc-500 dark:text-zinc-400 italic">No games available</p>
-                        {{ end }}
+                <dl class="mt-4 space-y-4">
+                    {{ range slice (dict "label" "Mobile" "items" .mobile) (dict "label" "Frontend" "items" .frontend) (dict "label" "Backend" "items" .backend) (dict "label" "Games" "items" .games) }}
+                    {{ if .items }}
+                    <div>
+                        <dt class="text-sm font-medium text-zinc-900 dark:text-zinc-100">{{ .label }}</dt>
+                        <dd class="mt-2 flex flex-wrap gap-2">
+                            {{ range .items }}<span class="rounded-full bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">{{ . }}</span>{{ end }}
+                        </dd>
                     </div>
-                </div>
+                    {{ end }}
+                    {{ end }}
+                </dl>
             </div>
-            -->
+            {{ end }}
 
-            <!-- Skills & Companies Card -->
+            <!-- Companies -->
+            {{ with .Site.Params.companies }}
             <div class="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
                 <h2 class="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
-                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true" class="h-6 w-6 flex-none">
-                        <path
-                            d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
-                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500">
-                        </path>
-                        <path
-                            d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="h-6 w-6 flex-none">
+                        <path d="M2.75 9.75a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H5.75a3 3 0 0 1-3-3v-8.5Z"
+                            class="fill-zinc-100 stroke-zinc-400 dark:fill-zinc-100/10 dark:stroke-zinc-500"></path>
+                        <path d="M3 14.25h6.249c.484 0 .952-.002 1.316.319l.777.682a.996.996 0 0 0 1.316 0l.777-.682c.364-.32.832-.319 1.316-.319H21M8.75 6.5V4.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2V6.5"
                             class="stroke-zinc-400 dark:stroke-zinc-500"></path>
                     </svg>
-                    <span class="ml-3">Skills & Companies</span>
+                    <span class="ml-3">Worked with</span>
                 </h2>
-                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                    <strong>Mobile</strong><br />
-                    {{ if .Site.Params.skills.mobile }}
-                    {{ range .Site.Params.skills.mobile }}
-                    {{ . }}<br>
-                    {{ end }}
-                    {{ else }}
-                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                    {{ end }}
-                </p>
-                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                    <strong>Frontend</strong><br />
-                    {{ if .Site.Params.skills.frontend }}
-                    {{ range .Site.Params.skills.frontend }}
-                    {{ . }}<br>
-                    {{ end }}
-                    {{ else }}
-                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                    {{ end }}
-                </p>
-                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                    <strong>Backend</strong><br />
-                    {{ if .Site.Params.skills.backend }}
-                    {{ range .Site.Params.skills.backend }}
-                    {{ . }}<br>
-                    {{ end }}
-                    {{ else }}
-                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                    {{ end }}
-                </p>
-                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                    <strong>Games</strong><br />
-                    {{ if .Site.Params.skills.games }}
-                    {{ range .Site.Params.skills.games }}
-                    {{ . }}<br>
-                    {{ end }}
-                    {{ else }}
-                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                    {{ end }}
-                </p>
-                <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
-                    <strong>Companies</strong><br />
-                    {{ if .Site.Params.companies }}
-                    {{ range .Site.Params.companies }}
-                    {{ . }}<br>
-                    {{ end }}
-                    {{ else }}
-                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
-                    {{ end }}
-                </p>
+                <ul class="mt-4 flex flex-wrap gap-x-2 gap-y-1 text-sm text-zinc-600 dark:text-zinc-400">
+                    {{ range . }}<li class="after:content-['·'] after:ml-2 last:after:content-none">{{ . }}</li>{{ end }}
+                </ul>
             </div>
+            {{ end }}
         </div>
     </div>
 </div>
+
+<!-- Games -->
+{{ $games := where .Site.RegularPages "Section" "games" }}
+{{ with $games }}
+<section class="mt-24 md:mt-28" aria-labelledby="home-games">
+    <div class="flex items-baseline justify-between">
+        <h2 id="home-games" class="text-lg font-semibold tracking-tight text-zinc-800 dark:text-zinc-100">Games</h2>
+        <a href="{{ "games/" | relURL }}" class="text-sm font-medium text-teal-600 transition hover:text-teal-500 dark:text-teal-400">All games &rarr;</a>
+    </div>
+    <ul class="mt-6 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-5">
+        {{ range first 5 .ByDate.Reverse }}
+        {{ $game := . }}
+        {{ $cover := "" }}
+        {{ with .Params.coverImage }}{{ $cover = $game.Resources.Get (printf "images/%s" .) }}{{ end }}
+        <li>
+            <a href="{{ .RelPermalink }}" class="group block">
+                <div class="aspect-[16/10] overflow-hidden rounded-xl bg-zinc-100 ring-1 ring-zinc-900/5 dark:bg-zinc-800 dark:ring-white/10">
+                    {{ if $cover }}<img src="{{ $cover.RelPermalink }}" alt="" loading="lazy" class="h-full w-full object-cover transition group-hover:scale-105">{{ end }}
+                </div>
+                <span class="mt-3 block text-sm font-medium text-zinc-800 transition group-hover:text-teal-500 dark:text-zinc-100">{{ .Title }}</span>
+            </a>
+        </li>
+        {{ end }}
+    </ul>
+</section>
+{{ end }}
 {{ end }}

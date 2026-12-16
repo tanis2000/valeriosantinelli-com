@@ -21,7 +21,7 @@ Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspir
   * `_default/baseof.html`: base shell, dark-mode init script and the shared page container (width, padding and top spacing) around every page's `main` block. Templates must not add their own container wrappers.
   * `_default/list.html`, `_default/single.html`: generic section list and article templates.
   * `games/list.html`: games-specific two-column layout (content + sticky game list with covers).
-  * `index.html`: homepage with bio, recent articles, skills and companies.
+  * `index.html`: homepage with bio, recent articles, skills, companies and latest games. Brand icons are inline SVGs in `partials/icons/` (no icon font or CDN).
   * `partials/header.html`, `footer.html`, `nav-items.html`: navigation. Links come from `[[menus.main]]` in `hugo.toml` (add a section there to show it in the header and footer); `nav-items.html` renders the header `<li>` items with the active state.
 * `docs/`: original migration plan, walkthrough and `project-history.md` (decisions, backlog, known tech debt).
 * `.github/workflows/deploy.yml`: build and FTP deploy to OVH on push to `main`.

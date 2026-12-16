@@ -1,6 +1,6 @@
 {{ $currentPage := . }}
 {{ range .Site.Menus.main }}
 {{ $active := or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}
-<li><a class="relative block px-3 py-2 transition {{ if $active }}text-teal-700 dark:text-teal-400{{ else }}hover:text-teal-700 dark:hover:text-teal-400{{ end }}"
+<li><a class="relative block px-3 py-2 transition {{ if $active }}text-indigo-700 dark:text-indigo-400{{ else }}hover:text-indigo-700 dark:hover:text-indigo-400{{ end }}"
         href="{{ .URL }}" {{ if $active }}aria-current="page" {{ end }}>{{ .Name }}</a></li>
 {{ end }}

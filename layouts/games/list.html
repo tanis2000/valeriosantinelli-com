@@ -9,7 +9,7 @@
             </h1>
         </header>
         {{ if .Content }}
-        <div class="mt-6 prose prose-zinc dark:prose-invert prose-a:text-teal-700 dark:prose-a:text-teal-400">
+        <div class="mt-6 prose prose-zinc dark:prose-invert prose-a:text-indigo-700 dark:prose-a:text-indigo-400">
             {{ .Content }}
         </div>
         {{ else }}
@@ -35,7 +35,7 @@
                         {{ if $cover }}
                         <img src="{{ $cover.RelPermalink }}" alt="{{ .Title }}" class="w-full h-32 rounded-lg object-cover mb-2">
                         {{ end }}
-                        <span class="text-sm font-medium text-zinc-900 dark:text-zinc-50 group-hover:text-teal-700 dark:group-hover:text-teal-400">
+                        <span class="text-sm font-medium text-zinc-900 dark:text-zinc-50 group-hover:text-indigo-700 dark:group-hover:text-indigo-400">
                             {{ .Title }}
                         </span>
                         {{ if .Summary }}

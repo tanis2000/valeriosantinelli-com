@@ -15,7 +15,7 @@
             (dict "url" "https://linkedin.com/in/valeriosantinelli" "label" "LinkedIn" "icon" "linkedin")
             (dict "url" "https://x.com/santinellival" "label" "X" "icon" "x")
             (dict "url" "https://instagram.com/valeriosantinelli" "label" "Instagram" "icon" "instagram") }}
-        <a href="{{ .url }}" class="inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium text-zinc-700 ring-1 ring-zinc-900/10 transition hover:text-teal-700 hover:ring-teal-700/40 dark:text-zinc-300 dark:ring-white/15 dark:hover:text-teal-400 dark:hover:ring-teal-400/40">
+        <a href="{{ .url }}" class="inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium text-zinc-700 ring-1 ring-zinc-900/10 transition hover:text-indigo-700 hover:ring-indigo-700/40 dark:text-zinc-300 dark:ring-white/15 dark:hover:text-indigo-400 dark:hover:ring-indigo-400/40">
             <span class="block h-5 w-5">{{ partial (printf "icons/%s.svg" .icon) . }}</span>{{ .label }}
         </a>
         {{ end }}
@@ -78,7 +78,7 @@
                     class="relative z-10 mt-2 text-sm text-zinc-700 group-hover:text-zinc-900 dark:text-zinc-300 dark:group-hover:text-zinc-100">
                     {{ .Summary | plainify | htmlUnescape }}</p>
                 <div aria-hidden="true"
-                    class="relative z-10 mt-4 flex items-center text-sm font-medium text-teal-700 dark:text-teal-400">Read
+                    class="relative z-10 mt-4 flex items-center text-sm font-medium text-indigo-700 dark:text-indigo-400">Read
                     article<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
                         class="ml-1 h-4 w-4 stroke-current">
                         <path d="M6.75 5.75 9.25 8l-2.5 2.25" stroke-width="1.5" stroke-linecap="round"
@@ -144,7 +144,7 @@
 <section class="mt-24 md:mt-28" aria-labelledby="home-games">
     <div class="flex items-baseline justify-between">
         <h2 id="home-games" class="text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">Games</h2>
-        <a href="{{ "games/" | relURL }}" class="text-sm font-medium text-teal-700 transition hover:text-teal-600 dark:text-teal-400 dark:hover:text-teal-300">All games &rarr;</a>
+        <a href="{{ "games/" | relURL }}" class="text-sm font-medium text-indigo-700 transition hover:text-indigo-600 dark:text-indigo-400 dark:hover:text-indigo-300">All games &rarr;</a>
     </div>
     <ul class="mt-6 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-5">
         {{ range first 5 .ByDate.Reverse }}
@@ -156,7 +156,7 @@
                 <div class="aspect-[16/10] overflow-hidden rounded-xl bg-zinc-100 ring-1 ring-zinc-900/5 dark:bg-zinc-800 dark:ring-white/10">
                     {{ if $cover }}<img src="{{ $cover.RelPermalink }}" alt="" loading="lazy" class="h-full w-full object-cover transition group-hover:scale-105">{{ end }}
                 </div>
-                <span class="mt-3 block text-sm font-medium text-zinc-800 transition group-hover:text-teal-700 dark:group-hover:text-teal-400 dark:text-zinc-100">{{ .Title }}</span>
+                <span class="mt-3 block text-sm font-medium text-zinc-800 transition group-hover:text-indigo-700 dark:group-hover:text-indigo-400 dark:text-zinc-100">{{ .Title }}</span>
             </a>
         </li>
         {{ end }}

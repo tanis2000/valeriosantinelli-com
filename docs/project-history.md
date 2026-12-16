@@ -37,7 +37,7 @@ Constraints that still apply:
 
 * No automated tests or build verification step in CI (the deploy workflow only builds and uploads).
 * No security headers configured (CSP, X-Frame-Options, etc.); depends on what OVH allows.
-* Hugo version is not pinned in the repo (consider documenting it or pinning it in the workflow).
+* Hugo is pinned to v0.172.3 in `deploy.yml`; keep it in step with the local version when upgrading.
 * Dependencies should be audited and updated periodically.
 * WordPress migration leftovers (`wp_export.xml`, `wp-md-export/`, `download_wp.py`) are git-ignored but still on disk; `download_wp.py` has had no security review. Delete them once the migration is confirmed complete.
 * `.hugo_build.lock` is git-ignored; delete it manually if a build hangs after being interrupted.

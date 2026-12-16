@@ -3,7 +3,7 @@
 Personal portfolio/blog migrated from WordPress to Hugo. Visual design is inspired by the TailwindUI "Spotlight" template (custom-built, not the paid template).
 
 ## Tech Stack
-* **Static site generator**: [Hugo](https://gohugo.io/) Extended (version not pinned; CI uses `latest`)
+* **Static site generator**: [Hugo](https://gohugo.io/) Extended, pinned to v0.172.3 in the CI workflow (update `hugo-version` in `deploy.yml` when upgrading locally)
 * **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) + `@tailwindcss/typography`, processed by PostCSS (`@tailwindcss/postcss`)
 * **Package manager**: pnpm (`pnpm-lock.yaml`).  CI uses pnpm too (`pnpm install --frozen-lockfile`).
 

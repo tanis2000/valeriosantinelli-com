@@ -26,12 +26,15 @@
 <div class="mt-16 sm:mt-20">
     <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
         {{ range $i, $img := slice
-            (dict "file" "tech_1771936246097.png" "alt" "Abstract illustration representing technology")
-            (dict "file" "music_1771936275635.png" "alt" "Abstract illustration representing music")
-            (dict "file" "games_1771936374799.png" "alt" "Abstract illustration representing games")
-            (dict "file" "writing_1771936404933.png" "alt" "Abstract illustration representing writing") }}
+            (dict "file" "tech_1771936246097.png" "url" "blog/" "label" "Articles" "alt" "Abstract illustration representing technology")
+            (dict "file" "music_1771936275635.png" "url" "music/" "label" "Music" "alt" "Abstract illustration representing music")
+            (dict "file" "games_1771936374799.png" "url" "games/" "label" "Games" "alt" "Abstract illustration representing games")
+            (dict "file" "writing_1771936404933.png" "url" "writing/" "label" "Writing" "alt" "Abstract illustration representing writing") }}
         <li class="relative aspect-[9/10] overflow-hidden rounded-xl bg-zinc-100 ring-1 ring-zinc-900/5 dark:bg-zinc-800 dark:ring-white/10 sm:rounded-2xl {{ if eq (mod $i 2) 0 }}sm:rotate-2{{ else }}sm:-rotate-2{{ end }}">
-            <img src="{{ printf "images/%s" $img.file | relURL }}" alt="{{ $img.alt }}" class="absolute inset-0 h-full w-full object-cover">
+            <a href="{{ $img.url | relURL }}" aria-label="{{ $img.label }}" class="group absolute inset-0 block focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-indigo-700 dark:focus-visible:outline-indigo-400">
+                <img src="{{ printf "images/%s" $img.file | relURL }}" alt="{{ $img.alt }}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105">
+                <span class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 pb-3 pt-10 text-sm font-semibold text-white" aria-hidden="true">{{ $img.label }}</span>
+            </a>
         </li>
         {{ end }}
     </ul>

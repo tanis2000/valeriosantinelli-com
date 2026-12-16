@@ -44,22 +44,22 @@
                     <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
                         <div
                             class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
-                            <img src="/images/tech_1771936246097.png" alt=""
+                            <img src="{{ "images/tech_1771936246097.png" | relURL }}" alt="Abstract illustration representing technology"
                                 class="absolute inset-0 h-full w-full object-cover">
                         </div>
                         <div
                             class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
-                            <img src="/images/music_1771936275635.png" alt=""
+                            <img src="{{ "images/music_1771936275635.png" | relURL }}" alt="Abstract illustration representing music"
                                 class="absolute inset-0 h-full w-full object-cover">
                         </div>
                         <div
                             class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:rotate-2">
-                            <img src="/images/games_1771936374799.png" alt=""
+                            <img src="{{ "images/games_1771936374799.png" | relURL }}" alt="Abstract illustration representing games"
                                 class="absolute inset-0 h-full w-full object-cover">
                         </div>
                         <div
                             class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 sm:w-72 sm:rounded-2xl dark:bg-zinc-800 sm:-rotate-2">
-                            <img src="/images/writing_1771936404933.png" alt=""
+                            <img src="{{ "images/writing_1771936404933.png" | relURL }}" alt="Abstract illustration representing writing"
                                 class="absolute inset-0 h-full w-full object-cover">
                         </div>
                     </div>
@@ -80,7 +80,7 @@
                                             class="relative z-10">{{ .Title }}</span></a>
                                 </h2>
                                 <time
-                                    class="relative z-10 order-first mb-3 flex items-center text-sm text-zinc-400 group-hover:text-zinc-600 dark:text-zinc-400 pl-3.5"><span
+                                    class="relative z-10 order-first mb-3 flex items-center text-sm text-zinc-500 group-hover:text-zinc-700 dark:text-zinc-400 pl-3.5"><span
                                         class="absolute inset-y-0 left-0 flex items-center" aria-hidden="true"><span
                                             class="h-4 w-0.5 rounded-full bg-zinc-200 dark:bg-zinc-500"></span></span>{{
                                     .Date.Format "January 2, 2006" }}</time>
@@ -147,7 +147,7 @@
                                         </div>
                                         {{ end }}
                                         {{ if not (where .Site.RegularPages "Section" "games") }}
-                                        <p class="text-zinc-400 dark:text-zinc-500 italic">No games available</p>
+                                        <p class="text-zinc-500 dark:text-zinc-400 italic">No games available</p>
                                         {{ end }}
                                     </div>
                                 </div>
@@ -176,7 +176,7 @@
                                     {{ . }}<br>
                                     {{ end }}
                                     {{ else }}
-                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
@@ -186,7 +186,7 @@
                                     {{ . }}<br>
                                     {{ end }}
                                     {{ else }}
-                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
@@ -196,7 +196,7 @@
                                     {{ . }}<br>
                                     {{ end }}
                                     {{ else }}
-                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
@@ -206,7 +206,7 @@
                                     {{ . }}<br>
                                     {{ end }}
                                     {{ else }}
-                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
                                     {{ end }}
                                 </p>
                                 <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
@@ -216,7 +216,7 @@
                                     {{ . }}<br>
                                     {{ end }}
                                     {{ else }}
-                                    <span class="text-zinc-400 dark:text-zinc-500 italic">No data available</span>
+                                    <span class="text-zinc-500 dark:text-zinc-400 italic">No data available</span>
                                     {{ end }}
                                 </p>
                             </div>

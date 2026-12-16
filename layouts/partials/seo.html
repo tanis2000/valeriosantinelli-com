@@ -6,7 +6,7 @@
 {{- if and .IsPage .Params.coverImage -}}
     {{- with .Resources.GetMatch (printf "images/%s" .Params.coverImage) -}}{{ $image = .Permalink }}{{- end -}}
 {{- end -}}
-{{- if not $image }}{{ $image = absURL "images/tech_1771936246097.png" }}{{ end -}}
+{{- if not $image }}{{ $image = absURL "images/og-default.png" }}{{ end -}}
 {{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
 <meta name="robots" content="noindex, follow">
 {{- end }}
